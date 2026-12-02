@@ -1,7 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Latesh Karmalkar | Data Analyst & AI Developer</title>
+    <title>Latesh Karmalkar | Junior Data Analyst & AI Developer</title>
+    <meta name="description" content="Latesh Karmalkar, Junior Data Analyst and AI developer in Mumbai. Dashboards, predictive maintenance analytics, automation, and AI applications with Python, SQL, Power BI and Laravel.">
+    <meta name="theme-color" content="#15966B">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Latesh Karmalkar | Junior Data Analyst & AI Developer">
+    <meta property="og:description" content="Dashboards, analytics, automation and AI applications. See projects and experience.">
+    <!-- Add your site address to show a preview image when the link is shared:
+    <meta property="og:image" content="https://YOUR-SITE-ADDRESS/images/about.png"> -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315966B'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3ELK%3C/text%3E%3C/svg%3E">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
@@ -152,6 +160,38 @@
             color: var(--text);
         }
         
+        /* SKILL TAGS */
+        .skill-groups {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-top: 18px;
+        }
+
+        .skill-groups .skill-label {
+            color: var(--charcoal);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            margin: 12px 0 6px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .skill-tags span {
+            background-color: var(--light-emerald);
+            color: var(--charcoal);
+            border-radius: 14px;
+            padding: 4px 12px;
+            font-size: 12.5px;
+            font-weight: 500;
+        }
+
         /* RESUME / EXPERIENCE */
         .resume-wrap {
             background-color: var(--white);
@@ -468,10 +508,13 @@
                                 <h2>Building Data-Driven Solutions with AI, Analytics & Automation</h2>
 
                                 <p>
-                                    <a href="https://github.com/lateshkarmalkar"
-                                       class="btn btn-primary py-3 px-4"
-                                       target="_blank" rel="noopener">
-                                        My Works
+                                    <a href="#project-section" class="btn btn-primary py-3 px-4">
+                                        View Projects
+                                    </a>
+                                    <a href="images/Latesh%20Karmalkar%20Resume.pdf"
+                                       class="btn btn-outline-primary py-3 px-4 ml-2"
+                                       download target="_blank" rel="noopener">
+                                        Download Resume
                                     </a>
                                 </p>
                             </div>
@@ -496,7 +539,7 @@
                                         <div class="about-img">
                                             <img src="images/about-me.png"
                                                  class="img-fluid rounded b-shadow-a"
-                                                 alt="Latesh Karmalkar">
+                                                 alt="Portrait of Latesh Karmalkar" loading="lazy">
                                         </div>
                                     </div>
 
@@ -510,38 +553,20 @@
                                     </div>
                                 </div>
 
-                                <div class="skill-mf">
+                                <div class="skill-mf skill-groups">
                                     <p class="title-s">Technical Skills</p>
 
-                                    <span>SQL</span>
-                                    <span class="pull-right">85%</span>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
+                                    <p class="skill-label">Languages &amp; Data</p>
+                                    <div class="skill-tags"><span>Python</span><span>SQL</span><span>MySQL</span><span>Pandas</span></div>
 
-                                    <span>Python</span>
-                                    <span class="pull-right">85%</span>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
+                                    <p class="skill-label">Analytics &amp; Visualization</p>
+                                    <div class="skill-tags"><span>Power BI</span><span>Chart.js</span><span>Data Visualization</span></div>
 
-                                    <span>Data Visualization</span>
-                                    <span class="pull-right">85%</span>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
+                                    <p class="skill-label">AI &amp; Machine Learning</p>
+                                    <div class="skill-tags"><span>Machine Learning</span><span>Scikit-learn</span><span>RAG</span><span>LLMs (Ollama)</span></div>
 
-                                    <span>Machine Learning</span>
-                                    <span class="pull-right">80%</span>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-
-                                    <span>Data Automation</span>
-                                    <span class="pull-right">80%</span>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
+                                    <p class="skill-label">Web &amp; Automation</p>
+                                    <div class="skill-tags"><span>Laravel</span><span>FastAPI</span><span>Data Automation</span><span>Arduino</span></div>
                                 </div>
                             </div>
                         </div>
@@ -709,29 +734,7 @@
 
                 <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" class="block-20 zoom-effect" style="background-image: url('images/proj_1.png');" target="_blank" rel="noopener"></a>
-                        <div class="text mt-3">
-                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" target="_blank" rel="noopener">Smart Document Insights – Local RAG Application</a></h3>
-                            <p>Built a local document Q&A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.</p>
-                            <p class="project-tech">Python | FastAPI | RAG | ChromaDB | Ollama</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 d-flex ftco-animate mb-4">
-                    <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" class="block-20 zoom-effect" style="background-image: url('images/proj_2.png');" target="_blank" rel="noopener"></a>
-                        <div class="text mt-3">
-                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" target="_blank" rel="noopener">AI Interview & Candidate Assessment System</a></h3>
-                            <p>Developed a FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.</p>
-                            <p class="project-tech">Python | FastAPI | LLM | Ollama</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 d-flex ftco-animate mb-4">
-                    <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" class="block-20 zoom-effect" style="background-image: url('images/proj_3.png');" target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" class="block-20 zoom-effect" aria-label="View project: Falling Ball Viscosity Timer" style="background-image: url('images/proj_3.png');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
                             <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" target="_blank" rel="noopener">Falling Ball Viscosity Timer</a></h3>
                             <p>Built an Arduino Mega timing system with two proximity sensors to measure how long a steel ball takes to fall through a liquid sample, with an offline web dashboard for live timing, per-sample logs and CSV export.</p>
@@ -742,7 +745,29 @@
 
                 <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_4.png');" target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" class="block-20 zoom-effect" aria-label="View project: Smart Document Insights – Local RAG Application" style="background-image: url('images/proj_1.png');" target="_blank" rel="noopener"></a>
+                        <div class="text mt-3">
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" target="_blank" rel="noopener">Smart Document Insights – Local RAG Application</a></h3>
+                            <p>Built a local document Q&A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.</p>
+                            <p class="project-tech">Python | FastAPI | RAG | ChromaDB | Ollama</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
+                    <div class="blog-entry">
+                        <a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" class="block-20 zoom-effect" aria-label="View project: AI Interview &amp; Candidate Assessment System" style="background-image: url('images/proj_2.png');" target="_blank" rel="noopener"></a>
+                        <div class="text mt-3">
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" target="_blank" rel="noopener">AI Interview & Candidate Assessment System</a></h3>
+                            <p>Developed a FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.</p>
+                            <p class="project-tech">Python | FastAPI | LLM | Ollama</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
+                    <div class="blog-entry">
+                        <a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" class="block-20 zoom-effect" aria-label="View project: Online Fraud Detection using Machine Learning" style="background-image: url('images/proj_4.png');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
                             <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" target="_blank" rel="noopener">Online Fraud Detection using Machine Learning</a></h3>
                             <p>Applied machine learning techniques to identify patterns associated with fraudulent transactions.</p>
@@ -753,7 +778,7 @@
 
                 <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" class="block-20 zoom-effect" style="background-image: url('images/proj_5.png');" target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" class="block-20 zoom-effect" aria-label="View project: Music Store Data Analysis using SQL" style="background-image: url('images/proj_5.png');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
                             <h3 class="heading"><a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" target="_blank" rel="noopener">Music Store Data Analysis using SQL</a></h3>
                             <p>Analyzed music store data using SQL queries to explore business performance and answer analytical questions.</p>
@@ -764,7 +789,7 @@
 
                 <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" class="block-20 zoom-effect" style="background-image: url('images/proj_6.png');" target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" class="block-20 zoom-effect" aria-label="View project: Talent Start – Web-Based Job Portal" style="background-image: url('images/proj_6.png');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
                             <h3 class="heading"><a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" target="_blank" rel="noopener">Talent Start – Web-Based Job Portal</a></h3>
                             <p>Developed a job portal connecting fresh graduates with employers through job postings, applications and application status tracking.</p>
@@ -823,7 +848,7 @@
                         </h4>
                         <br>
                         <p>
-                            <a href="images/Achievement%20and%20certification%20.pdf"
+                            <a href="images/Achievement%20and%20certification.pdf"
                                class="btn btn-primary py-3 px-5"
                                target="_blank" rel="noopener">
                                 View Certificates
@@ -886,7 +911,7 @@
                             </div>
                             <h3 class="mb-4">Download Resume</h3>
                             <p>
-                                <a href="images/Latesh%20Karmalkar.pdf"
+                                <a href="images/Latesh%20Karmalkar%20Resume.pdf"
                                    class="btn btn-primary py-3 px-4"
                                    download target="_blank" rel="noopener">
                                     Download Resume
@@ -915,17 +940,17 @@
             <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
                 <li class="ftco-animate normal-txt">Find me on</li>
                 <li class="ftco-animate">
-                    <a href="https://www.linkedin.com/in/latesh-karmalkar-71701a27bs/" target="_blank" rel="noopener">
+                    <a href="https://www.linkedin.com/in/latesh-karmalkar" aria-label="LinkedIn profile" target="_blank" rel="noopener">
                         <span class="icon-linkedin"></span>
                     </a>
                 </li>
                 <li class="ftco-animate">
-                    <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
+                    <a href="https://github.com/lateshkarmalkar" aria-label="GitHub profile" target="_blank" rel="noopener">
                         <span class="icon-github"></span>
                     </a>
                 </li>
                 <li class="ftco-animate">
-                    <a href="https://www.instagram.com/_lateshhhh_/" target="_blank" rel="noopener">
+                    <a href="https://www.instagram.com/_lateshhhh_/" aria-label="Instagram profile" target="_blank" rel="noopener">
                         <span class="icon-instagram"></span>
                     </a>
                 </li>
@@ -942,7 +967,7 @@
                 <div class="col-md-12 text-center">
                     <p>
                         Copyright &copy;<script>document.write(new Date().getFullYear());</script>
-                        All rights reserved
+                        Latesh Karmalkar. All rights reserved.
                     </p>
                 </div>
             </div>
