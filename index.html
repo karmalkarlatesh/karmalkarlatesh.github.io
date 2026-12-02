@@ -275,9 +275,38 @@
             color: var(--charcoal);
         }
 
+        .contact-section .contact-info .box {
+            padding: 1.75rem 1rem !important;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-section .contact-info .box h3 {
+            font-size: 15px;
+            letter-spacing: 1px;
+            margin-bottom: 1rem !important;
+        }
+
+        .contact-section .contact-info .box p {
+            margin-bottom: 0;
+        }
+
         .contact-section .contact-info .box p a:not(.btn) {
             color: var(--emerald) !important;
-            word-break: break-word;
+            font-size: 15px;
+            white-space: nowrap;
+        }
+
+        .contact-section .contact-info .box .btn-primary {
+            border: 1px solid var(--emerald) !important;
+            outline: none !important;
+            box-shadow: 0 8px 18px rgba(21, 150, 107, 0.25) !important;
+        }
+
+        @media (max-width: 991px) {
+            .contact-section .contact-info .box p a:not(.btn) {
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
         }
 
         .contact-section .contact-info .box p a:not(.btn):hover {
@@ -820,7 +849,7 @@
 
                 <div class="row d-flex contact-info mb-5">
     
-                    <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
+                    <div class="col-md-6 col-lg-2 d-flex ftco-animate mb-3">
                         <div class="align-self-stretch box p-4 text-center">
                             <div class="icon d-flex align-items-center justify-content-center">
                                 <span class="icon-map-signs"></span>
@@ -840,7 +869,7 @@
                         </div>
                     </div>
     
-                    <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
+                    <div class="col-md-6 col-lg-4 d-flex ftco-animate mb-3">
                         <div class="align-self-stretch box p-4 text-center">
                             <div class="icon d-flex align-items-center justify-content-center">
                                 <span class="icon-paper-plane"></span>
