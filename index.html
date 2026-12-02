@@ -160,6 +160,30 @@
             color: var(--text);
         }
         
+        /* ABOUT COUNTER (readable on the light background) */
+        #about-section .counter-wrap .text .number,
+        #about-section .counter-wrap .text span.number {
+            color: var(--emerald) !important;
+            font-weight: 700;
+        }
+
+        #about-section .counter-wrap .text span {
+            color: var(--charcoal) !important;
+        }
+
+        /* BUTTONS: white text, emerald edge (overrides template colours) */
+        html body a.btn.btn-primary,
+        html body .btn.btn-primary {
+            color: var(--white) !important;
+            border: 1px solid var(--emerald) !important;
+            outline: none !important;
+        }
+
+        html body a.btn.btn-outline-primary {
+            color: var(--emerald) !important;
+            border: 2px solid var(--emerald) !important;
+        }
+
         /* SKILL TAGS */
         .skill-groups {
             background-color: var(--white);
