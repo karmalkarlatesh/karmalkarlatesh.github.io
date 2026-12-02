@@ -21,286 +21,316 @@
 
     <style>
         :root {
-            --cream: #F5EDE3;
-            --latte: #E8D8C5;
-            --coffee: #6F4E37;
-            --dark-coffee: #3B2418;
-            --text-color: #3B2418;
+            --charcoal: #252A2E;
+            --dark-charcoal: #1B2023;
+            --emerald: #15966B;
+            --light-emerald: #DDEBE4;
+            --off-white: #F7F7F4;
             --white: #FFFFFF;
+            --heading: #252A2E;
+            --text: #555D5A;
+            --border: #E1E6E2;
         }
-
+        
+        /* GENERAL */
         html {
             scroll-behavior: smooth;
         }
-
+        
         body {
-            background-color: var(--cream) !important;
-            color: var(--text-color);
+            background-color: var(--off-white) !important;
+            color: var(--text);
             font-family: 'Poppins', sans-serif;
         }
-
-        /* Main sections */
+        
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--heading);
+        }
+        
+        p {
+            color: var(--text);
+        }
+        
+        /* NAVBAR */
+        .ftco-navbar-light,
+        .ftco-navbar-light.scrolled {
+            background-color: var(--charcoal) !important;
+        }
+        
+        .ftco-navbar-light .navbar-brand,
+        .ftco-navbar-light .nav-link {
+            color: var(--white) !important;
+        }
+        
+        .ftco-navbar-light .nav-link:hover,
+        .ftco-navbar-light .nav-item.active .nav-link {
+            color: #53C99C !important;
+        }
+        
+        /* HOME / HERO */
+        .hero,
+        .hero .slider-item {
+            background-color: var(--charcoal) !important;
+        }
+        
+        .hero .overlay {
+            background: var(--dark-charcoal) !important;
+            opacity: 0.75;
+        }
+        
+        .hero h1,
+        .hero h2,
+        .hero h3,
+        .hero p,
+        .hero .subheading {
+            color: var(--white) !important;
+        }
+        
+        .hero .text,
+        .hero .text span {
+            color: #DDEBE4 !important;
+        }
+        
+        .hero #typing-animation {
+            color: #53C99C !important;
+        }
+        
+        /* BUTTONS */
+        .btn-primary {
+            background-color: var(--emerald) !important;
+            border-color: var(--emerald) !important;
+            color: var(--white) !important;
+        }
+        
+        .btn-primary:hover {
+            background-color: #107A57 !important;
+            border-color: #107A57 !important;
+        }
+        
+        .btn-outline-primary {
+            color: var(--emerald) !important;
+            border-color: var(--emerald) !important;
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--emerald) !important;
+            color: var(--white) !important;
+        }
+        
+        /* MAIN SECTIONS */
         .ftco-section,
         .bg-light,
         #about-section,
         #resume-section,
         #project-section,
         #contact-section {
-            background-color: var(--cream) !important;
-            color: var(--text-color);
+            background-color: var(--off-white) !important;
+            color: var(--text);
         }
-
-        /* Navigation */
-        .ftco-navbar-light,
-        .ftco-navbar-light.scrolled {
-            background-color: var(--dark-coffee) !important;
+        
+        /* SECTION HEADINGS */
+        .heading-section h1.big {
+            color: var(--light-emerald) !important;
+            opacity: 0.65;
         }
-
-        .ftco-navbar-light .navbar-brand,
-        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
-            color: var(--cream) !important;
+        
+        .heading-section h2,
+        .heading-section h3 {
+            color: var(--charcoal);
         }
-
-        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover {
-            color: #D8B99A !important;
+        
+        .heading-section .subheading {
+            color: var(--emerald) !important;
         }
-
-        /* Hero */
-        .hero,
-        .hero .slider-item {
-            background-color: #DCCDBB !important;
+        
+        /* ABOUT SECTION */
+        #about-section .about-info li span:first-child {
+            color: var(--charcoal);
+            font-weight: 600;
         }
-
-        .hero .overlay {
-            background: #DCCDBB !important;
-            opacity: 0.2;
+        
+        #about-section .about-info li span:last-child {
+            color: var(--text);
         }
-
-        .hero h1,
-        .hero h2,
-        .hero .subheading,
-        .hero #typing-animation {
-            color: var(--cream) !important;
-        }
-
-        #typing-animation {
-            position: relative;
-            font-size: 30px;
-            font-weight: bold;
-            min-height: 42px;
-            display: inline-block;
-        }
-
-        /* Headings */
-        h1, h2, h3, h4, h5, h6 {
-            color: var(--dark-coffee);
-        }
-
-        /* Text */
-        body p,
-        .about-info span,
-        .skill-mf span,
-        .resume-wrap li {
-            color: var(--text-color);
-        }
-
-        /* Buttons */
-        .btn-primary,
-        .btn-primary:hover,
-        .btn-primary:focus {
-            background-color: var(--coffee) !important;
-            border-color: var(--coffee) !important;
-            color: var(--white) !important;
-            border-radius: 6px;
-        }
-
-        /* Skills */
-        .about-mf .box-shadow-full {
-            padding-top: 4rem;
-            padding-bottom: 4rem;
-        }
-
-        .about-mf .about-img {
-            margin-bottom: 2rem;
-        }
-
-        .about-mf .about-img img {
-            margin-left: 10px;
-        }
-
-        .skill-mf .progress {
-            margin: .5rem 0 1.2rem 0;
-            border-radius: 10px;
-            height: .7rem;
-            background-color: #D9C8B5;
-        }
-
-        .skill-mf .progress .progress-bar {
-            height: .7rem;
-            background-color: var(--coffee) !important;
-        }
-
-        /* Experience and education */
+        
+        /* RESUME / EXPERIENCE */
         .resume-wrap {
-            background-color: var(--latte) !important;
-            color: var(--dark-coffee);
-            border-radius: 10px;
+            background-color: var(--white);
+            border-left: 3px solid var(--emerald);
             padding: 25px;
-            height: 100%;
-            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.08);
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
         }
-
-        .resume-wrap ul {
-            padding-left: 20px;
-        }
-
-        .resume-wrap li {
-            margin-bottom: 8px;
-        }
-
+        
         .resume-wrap .date {
-            color: var(--coffee);
+            color: var(--emerald) !important;
+            font-weight: 600;
         }
-
+        
+        .resume-wrap h2,
         .resume-wrap .position {
-            color: var(--coffee);
+            color: var(--charcoal);
         }
-
-        /* Projects */
+        
+        /* SKILLS */
+        .progress-bar {
+            background-color: var(--emerald) !important;
+        }
+        
+        .progress {
+            background-color: #E3E8E4 !important;
+        }
+        
+        .skill-mf .title {
+            color: var(--charcoal);
+        }
+        
+        /* PROJECTS */
         .blog-entry {
-            background-color: var(--latte) !important;
-            border-radius: 12px;
+            background-color: var(--white) !important;
+            border-radius: 10px;
             overflow: hidden;
-            height: 100%;
-            width: 100%;
-            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.10);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-
-        .blog-entry .block-20 {
-            display: block;
-            background-size: cover;
-            background-position: center;
-            min-height: 230px;
+        
+        .blog-entry:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
         }
-
+        
         .blog-entry .text {
-            padding: 15px;
-        }
-
-        .blog-entry .heading a {
-            color: var(--dark-coffee) !important;
-        }
-
-        .blog-entry p {
-            color: var(--text-color) !important;
-            line-height: 1.7;
-        }
-
-        .project-tech {
-            font-size: 13px;
-            color: var(--coffee) !important;
-            font-weight: 500;
-        }
-
-        .zoom-effect {
-            overflow: hidden;
-            transition: transform 0.3s ease-out;
-        }
-
-        .zoom-effect:hover {
-            transform: scale(1.03);
-        }
-
-        /* Contact */
-        .contact-info .box {
-            background-color: var(--latte) !important;
-            border-radius: 10px;
-            height: 100%;
-            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.08);
-        }
-
-        .contact-info .box h3 {
-            color: var(--dark-coffee) !important;
-        }
-
-        .contact-info .box p,
-        .contact-info .box a {
-            color: var(--coffee) !important;
-        }
-
-        .contact-info .icon span {
-            color: var(--coffee);
-        }
-
-        /* Links */
-        a {
-            color: var(--coffee);
-        }
-
-        /* Certifications */
-        #section-counter {
-            background-color: var(--cream) !important;
-        }
-
-        #section-counter .block-18 {
-            background-color: var(--latte);
-            border-radius: 10px;
+            background-color: var(--white);
             padding: 20px;
         }
-
-        #section-counter .number,
-        #section-counter span {
-            color: var(--dark-coffee);
+        
+        .blog-entry h3 a {
+            color: var(--charcoal) !important;
         }
-
-        .ftco-hireme {
-            background-color: var(--dark-coffee);
+        
+        .blog-entry h3 a:hover {
+            color: var(--emerald) !important;
+        }
+        
+        .blog-entry p {
+            color: var(--text);
+        }
+        
+        /* PROJECT LINKS */
+        .blog-entry .btn,
+        .blog-entry a.btn {
+            color: var(--emerald);
+        }
+        
+        /* COUNTER */
+        #section-counter {
+            background-color: var(--light-emerald) !important;
             background-image: none !important;
         }
-
-        .ftco-hireme .overlay {
-            background: var(--dark-coffee);
-            opacity: 0.95;
+        
+        #section-counter .block-18 {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 10px;
         }
-
+        
+        #section-counter .number {
+            color: var(--emerald) !important;
+        }
+        
+        #section-counter .text strong,
+        #section-counter .text span {
+            color: var(--charcoal);
+        }
+        
+        /* HIRE ME SECTION */
+        .ftco-hireme {
+            background-color: var(--charcoal) !important;
+            background-image: none !important;
+        }
+        
         .ftco-hireme h2,
-        .ftco-hireme h4,
-        .ftco-hireme span {
-            color: var(--cream) !important;
+        .ftco-hireme p {
+            color: var(--white) !important;
         }
-
-        /* Footer */
+        
+        .ftco-hireme .btn {
+            background-color: var(--emerald) !important;
+            border-color: var(--emerald) !important;
+        }
+        
+        /* CONTACT */
+        .contact-section .box,
+        .contact-info {
+            background-color: var(--white);
+            border-radius: 10px;
+        }
+        
+        .contact-section .icon,
+        .contact-section .icon span {
+            color: var(--emerald) !important;
+        }
+        
+        .contact-section h3 {
+            color: var(--charcoal);
+        }
+        
+        /* LINKS */
+        a {
+            color: var(--emerald);
+        }
+        
+        a:hover {
+            color: #107A57;
+            text-decoration: none;
+        }
+        
+        /* FOOTER */
         .ftco-footer {
-            background-color: var(--dark-coffee) !important;
-            color: var(--cream) !important;
+            background-color: var(--charcoal) !important;
+            color: #DDEBE4 !important;
         }
-
+        
+        .ftco-footer h2,
+        .ftco-footer h3,
+        .ftco-footer h4,
         .ftco-footer p,
-        .ftco-footer a,
-        .ftco-footer-social a {
-            color: var(--cream) !important;
+        .ftco-footer a {
+            color: var(--white) !important;
         }
-
-        /* Social icons */
-        .ftco-footer-social a {
-            background-color: var(--coffee);
-            border-radius: 50%;
+        
+        .ftco-footer a:hover {
+            color: #53C99C !important;
         }
-
-        /* Responsive */
-        @media (max-width: 767px) {
-            #typing-animation {
-                font-size: 23px;
-            }
-
-            .blog-entry .block-20 {
-                min-height: 200px;
-            }
-
+        
+        /* SOCIAL ICONS */
+        .ftco-footer-social li a {
+            background-color: var(--emerald) !important;
+            color: var(--white) !important;
+        }
+        
+        /* SELECTION */
+        ::selection {
+            background-color: var(--emerald);
+            color: var(--white);
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
             .resume-wrap {
-                margin-bottom: 20px;
+                padding: 18px;
+            }
+        
+            .blog-entry {
+                margin-bottom: 25px;
+            }
+        
+            .hero h1 {
+                font-size: 35px;
             }
         }
+
     </style>
 </head>
 
