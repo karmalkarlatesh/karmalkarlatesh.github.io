@@ -7,8 +7,9 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Latesh Karmalkar | Junior Data Analyst & AI Developer">
     <meta property="og:description" content="Dashboards, analytics, automation and AI applications. See projects and experience.">
-    <!-- Add your site address to show a preview image when the link is shared:
-    <meta property="og:image" content="https://YOUR-SITE-ADDRESS/images/about.png"> -->
+    <link rel="canonical" href="https://karmalkarlatesh.github.io/">
+    <meta property="og:url" content="https://karmalkarlatesh.github.io/">
+    <meta property="og:image" content="https://karmalkarlatesh.github.io/images/about.png">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315966B'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3ELK%3C/text%3E%3C/svg%3E">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -218,6 +219,9 @@
 
         /* RESUME / EXPERIENCE */
         .resume-wrap {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
             background-color: var(--white);
             border-left: 3px solid var(--emerald);
             padding: 25px;
@@ -226,6 +230,17 @@
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
         }
         
+        .resume-wrap li {
+            font-size: 13.5px;
+            line-height: 1.65;
+        }
+
+        .resume-wrap > p:last-child {
+            margin-top: auto;
+            padding-top: 10px;
+            margin-bottom: 0;
+        }
+
         .resume-wrap .date {
             color: var(--emerald) !important;
             font-weight: 600;
@@ -664,7 +679,7 @@
             <br>
 
             <div class="row">
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4 d-flex">
                     <div class="resume-wrap ftco-animate">
                         <span class="date">September 2026 – Present</span>
                         <h2>Junior Data Analyst</h2>
@@ -678,7 +693,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4 d-flex">
                     <div class="resume-wrap ftco-animate">
                         <span class="date">November 2025 – August 2026</span>
                         <h2>Data Analyst Intern</h2>
@@ -692,7 +707,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4 d-flex">
                     <div class="resume-wrap ftco-animate">
                         <span class="date">May 2025 – July 2025</span>
                         <h2>AI/ML Intern</h2>
@@ -720,7 +735,7 @@
             <br>
 
             <div class="row">
-                <div class="col-md-6">
+                <div class="col-md-6 d-flex">
                     <div class="resume-wrap ftco-animate">
                         <span class="date">2022 – 2025</span>
                         <h2>Bachelor of Science in Information Technology</h2>
@@ -729,7 +744,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6">
+                <div class="col-md-6 d-flex">
                     <div class="resume-wrap ftco-animate">
                         <span class="date">2020 – 2022</span>
                         <h2>Higher Secondary School</h2>
@@ -898,7 +913,7 @@
 
                 <div class="row d-flex contact-info mb-5">
     
-                    <div class="col-md-6 col-lg-2 d-flex ftco-animate mb-3">
+                    <div class="col-md-4 col-lg-3 d-flex ftco-animate mb-3">
                         <div class="align-self-stretch box p-4 text-center">
                             <div class="icon d-flex align-items-center justify-content-center">
                                 <span class="icon-map-signs"></span>
@@ -908,17 +923,7 @@
                         </div>
                     </div>
     
-                    <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
-                        <div class="align-self-stretch box p-4 text-center">
-                            <div class="icon d-flex align-items-center justify-content-center">
-                                <span class="icon-phone2"></span>
-                            </div>
-                            <h3 class="mb-4">Phone</h3>
-                            <p><a href="tel:+917738710055">+91 77387 10055</a></p>
-                        </div>
-                    </div>
-    
-                    <div class="col-md-6 col-lg-4 d-flex ftco-animate mb-3">
+                    <div class="col-md-4 col-lg-5 d-flex ftco-animate mb-3">
                         <div class="align-self-stretch box p-4 text-center">
                             <div class="icon d-flex align-items-center justify-content-center">
                                 <span class="icon-paper-plane"></span>
@@ -928,7 +933,7 @@
                         </div>
                     </div>
     
-                    <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
+                    <div class="col-md-4 col-lg-4 d-flex ftco-animate mb-3">
                         <div class="align-self-stretch box p-4 text-center">
                             <div class="icon d-flex align-items-center justify-content-center">
                                 <span class="icon-globe"></span>
