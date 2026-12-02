@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,6 +20,101 @@
     <link rel="stylesheet" href="css/style.css">
 
     <style>
+        :root {
+            --cream: #F5EDE3;
+            --latte: #E8D8C5;
+            --coffee: #6F4E37;
+            --dark-coffee: #3B2418;
+            --text-color: #3B2418;
+            --white: #FFFFFF;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--cream) !important;
+            color: var(--text-color);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Main sections */
+        .ftco-section,
+        .bg-light,
+        #about-section,
+        #resume-section,
+        #project-section,
+        #contact-section {
+            background-color: var(--cream) !important;
+            color: var(--text-color);
+        }
+
+        /* Navigation */
+        .ftco-navbar-light,
+        .ftco-navbar-light.scrolled {
+            background-color: var(--dark-coffee) !important;
+        }
+
+        .ftco-navbar-light .navbar-brand,
+        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
+            color: var(--cream) !important;
+        }
+
+        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover {
+            color: #D8B99A !important;
+        }
+
+        /* Hero */
+        .hero,
+        .hero .slider-item {
+            background-color: var(--dark-coffee);
+        }
+
+        .hero .overlay {
+            background: var(--dark-coffee);
+            opacity: 0.78;
+        }
+
+        .hero h1,
+        .hero h2,
+        .hero .subheading,
+        .hero #typing-animation {
+            color: var(--cream) !important;
+        }
+
+        #typing-animation {
+            position: relative;
+            font-size: 30px;
+            font-weight: bold;
+            min-height: 42px;
+            display: inline-block;
+        }
+
+        /* Headings */
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--dark-coffee);
+        }
+
+        /* Text */
+        body p,
+        .about-info span,
+        .skill-mf span,
+        .resume-wrap li {
+            color: var(--text-color);
+        }
+
+        /* Buttons */
+        .btn-primary,
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: var(--coffee) !important;
+            border-color: var(--coffee) !important;
+            color: var(--white) !important;
+            border-radius: 6px;
+        }
+
+        /* Skills */
         .about-mf .box-shadow-full {
             padding-top: 4rem;
             padding-bottom: 4rem;
@@ -34,36 +130,24 @@
 
         .skill-mf .progress {
             margin: .5rem 0 1.2rem 0;
-            border-radius: 0;
+            border-radius: 10px;
             height: .7rem;
+            background-color: #D9C8B5;
         }
 
         .skill-mf .progress .progress-bar {
             height: .7rem;
-            background-color: #ffbd39;
+            background-color: var(--coffee) !important;
         }
 
-        #typing-animation {
-            position: relative;
-            font-size: 30px;
-            font-weight: bold;
-            color: #fff;
-            min-height: 42px;
-            display: inline-block;
-        }
-
-        .zoom-effect {
-            overflow: hidden;
-            transition: transform 0.3s ease-out;
-        }
-
-        .zoom-effect:hover {
-            transform: scale(1.05);
-        }
-
-        .project-tech {
-            font-size: 13px;
-            color: #999;
+        /* Experience and education */
+        .resume-wrap {
+            background-color: var(--latte) !important;
+            color: var(--dark-coffee);
+            border-radius: 10px;
+            padding: 25px;
+            height: 100%;
+            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.08);
         }
 
         .resume-wrap ul {
@@ -74,9 +158,147 @@
             margin-bottom: 8px;
         }
 
+        .resume-wrap .date {
+            color: var(--coffee);
+        }
+
+        .resume-wrap .position {
+            color: var(--coffee);
+        }
+
+        /* Projects */
+        .blog-entry {
+            background-color: var(--latte) !important;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 100%;
+            width: 100%;
+            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.10);
+        }
+
+        .blog-entry .block-20 {
+            display: block;
+            background-size: cover;
+            background-position: center;
+            min-height: 230px;
+        }
+
+        .blog-entry .text {
+            padding: 15px;
+        }
+
+        .blog-entry .heading a {
+            color: var(--dark-coffee) !important;
+        }
+
+        .blog-entry p {
+            color: var(--text-color) !important;
+            line-height: 1.7;
+        }
+
+        .project-tech {
+            font-size: 13px;
+            color: var(--coffee) !important;
+            font-weight: 500;
+        }
+
+        .zoom-effect {
+            overflow: hidden;
+            transition: transform 0.3s ease-out;
+        }
+
+        .zoom-effect:hover {
+            transform: scale(1.03);
+        }
+
+        /* Contact */
+        .contact-info .box {
+            background-color: var(--latte) !important;
+            border-radius: 10px;
+            height: 100%;
+            box-shadow: 0 5px 20px rgba(59, 36, 24, 0.08);
+        }
+
+        .contact-info .box h3 {
+            color: var(--dark-coffee) !important;
+        }
+
+        .contact-info .box p,
+        .contact-info .box a {
+            color: var(--coffee) !important;
+        }
+
+        .contact-info .icon span {
+            color: var(--coffee);
+        }
+
+        /* Links */
+        a {
+            color: var(--coffee);
+        }
+
+        /* Certifications */
+        #section-counter {
+            background-color: var(--cream) !important;
+        }
+
+        #section-counter .block-18 {
+            background-color: var(--latte);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        #section-counter .number,
+        #section-counter span {
+            color: var(--dark-coffee);
+        }
+
+        .ftco-hireme {
+            background-color: var(--dark-coffee);
+            background-image: none !important;
+        }
+
+        .ftco-hireme .overlay {
+            background: var(--dark-coffee);
+            opacity: 0.95;
+        }
+
+        .ftco-hireme h2,
+        .ftco-hireme h4,
+        .ftco-hireme span {
+            color: var(--cream) !important;
+        }
+
+        /* Footer */
+        .ftco-footer {
+            background-color: var(--dark-coffee) !important;
+            color: var(--cream) !important;
+        }
+
+        .ftco-footer p,
+        .ftco-footer a,
+        .ftco-footer-social a {
+            color: var(--cream) !important;
+        }
+
+        /* Social icons */
+        .ftco-footer-social a {
+            background-color: var(--coffee);
+            border-radius: 50%;
+        }
+
+        /* Responsive */
         @media (max-width: 767px) {
             #typing-animation {
                 font-size: 23px;
+            }
+
+            .blog-entry .block-20 {
+                min-height: 200px;
+            }
+
+            .resume-wrap {
+                margin-bottom: 20px;
             }
         }
     </style>
@@ -151,8 +373,7 @@
                                         const currentText = typingTexts[typingTextIndex];
 
                                         if (!deleting) {
-                                            typingElement.textContent =
-                                                currentText.substring(0, typingCharIndex + 1);
+                                            typingElement.textContent = currentText.substring(0, typingCharIndex + 1);
                                             typingCharIndex++;
 
                                             if (typingCharIndex === currentText.length) {
@@ -161,14 +382,12 @@
                                                 return;
                                             }
                                         } else {
-                                            typingElement.textContent =
-                                                currentText.substring(0, typingCharIndex - 1);
+                                            typingElement.textContent = currentText.substring(0, typingCharIndex - 1);
                                             typingCharIndex--;
 
                                             if (typingCharIndex === 0) {
                                                 deleting = false;
-                                                typingTextIndex =
-                                                    (typingTextIndex + 1) % typingTexts.length;
+                                                typingTextIndex = (typingTextIndex + 1) % typingTexts.length;
                                             }
                                         }
 
@@ -230,36 +449,31 @@
                                     <span>SQL</span>
                                     <span class="pull-right">85%</span>
                                     <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%"
-                                             aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
 
                                     <span>Python</span>
                                     <span class="pull-right">85%</span>
                                     <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%"
-                                             aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
 
                                     <span>Data Visualization</span>
                                     <span class="pull-right">85%</span>
                                     <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:85%"
-                                             aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
 
                                     <span>Machine Learning</span>
                                     <span class="pull-right">80%</span>
                                     <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:80%"
-                                             aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" role="progressbar" style="width:80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
 
                                     <span>Data Automation</span>
                                     <span class="pull-right">80%</span>
                                     <div class="progress">
-                                        <div class="progress-bar" role="progressbar" style="width:80%"
-                                             aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" role="progressbar" style="width:80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
                                 </div>
                             </div>
@@ -282,30 +496,12 @@
                                 </p>
 
                                 <ul class="about-info mt-4 px-md-0 px-2">
-                                    <li class="d-flex">
-                                        <span>Profile:</span>
-                                        <span>Junior Data Analyst | AI & Data Science</span>
-                                    </li>
-                                    <li class="d-flex">
-                                        <span>Domain:</span>
-                                        <span>Data Analytics, Predictive Maintenance, AI & Automation</span>
-                                    </li>
-                                    <li class="d-flex">
-                                        <span>Education:</span>
-                                        <span>Bachelor of Science in Information Technology</span>
-                                    </li>
-                                    <li class="d-flex">
-                                        <span>Languages:</span>
-                                        <span>English, Hindi, Marathi</span>
-                                    </li>
-                                    <li class="d-flex">
-                                        <span>Tools:</span>
-                                        <span>Python, SQL, Power BI, Laravel, FastAPI, MySQL</span>
-                                    </li>
-                                    <li class="d-flex">
-                                        <span>Interests:</span>
-                                        <span>AI, Data Engineering, Automation, RAG & LLMs</span>
-                                    </li>
+                                    <li class="d-flex"><span>Profile:</span><span>Junior Data Analyst | AI & Data Science</span></li>
+                                    <li class="d-flex"><span>Domain:</span><span>Data Analytics, Predictive Maintenance, AI & Automation</span></li>
+                                    <li class="d-flex"><span>Education:</span><span>Bachelor of Science in Information Technology</span></li>
+                                    <li class="d-flex"><span>Languages:</span><span>English, Hindi, Marathi</span></li>
+                                    <li class="d-flex"><span>Tools:</span><span>Python, SQL, Power BI, Laravel, FastAPI, MySQL</span></li>
+                                    <li class="d-flex"><span>Interests:</span><span>AI, Data Engineering, Automation, RAG & LLMs</span></li>
                                 </ul>
                             </div>
                         </div>
@@ -313,7 +509,7 @@
                         <div class="counter-wrap ftco-animate d-flex mt-md-3">
                             <div class="text">
                                 <p class="mb-4">
-                                    <span class="number" data-number="8">0</span>
+                                    <span class="number" data-number="6">0</span>
                                     <span>+</span>
                                     <span>&nbsp; Projects & Applications</span>
                                 </p>
@@ -341,10 +537,7 @@
                 <div class="col-md-10 heading-section text-center ftco-animate">
                     <h1 class="big big-2">Experience</h1>
                     <h2 class="mb-4">Professional Experience</h2>
-                    <p>
-                        Experience in data analytics, dashboard development, reporting,
-                        automation and AI-powered application development.
-                    </p>
+                    <p>Experience in data analytics, dashboard development, reporting, automation and AI-powered application development.</p>
                 </div>
             </div>
 
@@ -394,9 +587,7 @@
                             <li>Worked on data preparation, model tuning and performance comparison.</li>
                         </ul>
                         <p>
-                            <a href="images/internship.jpg"
-                               class="btn btn-primary py-3 px-4"
-                               target="_blank" rel="noopener">
+                            <a href="images/internship.jpg" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener">
                                 View Certificate
                             </a>
                         </p>
@@ -435,172 +626,91 @@
         </div>
     </section>
 
-    
     <!-- Projects -->
     <section class="ftco-section" id="project-section">
         <div class="container">
-    
+
             <div class="row justify-content-center mb-5 pb-5">
                 <div class="col-md-7 heading-section text-center ftco-animate">
                     <h1 class="big big-2">Projects</h1>
                     <h2 class="mb-4">Featured Projects</h2>
-                    <p>
-                        Selected projects in data analytics, machine learning,
-                        AI applications, computer vision and automation.
-                    </p>
+                    <p>Selected projects in data analytics, machine learning, AI applications, computer vision and automation.</p>
                 </div>
             </div>
-    
-            <!-- First row -->
+
             <div class="row d-flex">
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_1.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
-                                    Smart Document Insights – Local RAG Application
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Smart-Document-Insights" target="_blank" rel="noopener">Smart Document Insights – Local RAG Application</a></h3>
                             <p>Built a local document Q&A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.</p>
                             <p class="project-tech">Python | FastAPI | RAG | ChromaDB | Ollama</p>
                         </div>
                     </div>
                 </div>
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_2.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
-                                    AI Interview & Candidate Assessment System
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" target="_blank" rel="noopener">AI Interview & Candidate Assessment System</a></h3>
                             <p>Developed a FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.</p>
                             <p class="project-tech">Python | FastAPI | LLM | Ollama</p>
                         </div>
                     </div>
                 </div>
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_5.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
-                                    Air Drawing – Computer Vision Application
-                                </a>
-                            </h3>
-                            <p>Created a hand-tracking drawing application with gesture-based drawing, colour selection, erasing and recording features.</p>
-                            <p class="project-tech">Python | OpenCV | MediaPipe | NumPy</p>
-                        </div>
-                    </div>
-                </div>
-    
-            </div>
-    
-            <br>
-    
-            <!-- Second row -->
-            <div class="row d-flex">
-    
-                <div class="col-md-4 d-flex ftco-animate">
-                    <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_1.jpg');"
-                           target="_blank" rel="noopener"></a>
-                        <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
-                                    Arduino-Based Measurement Prototype
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" target="_blank" rel="noopener">Arduino-Based Measurement Prototype</a></h3>
                             <p>Developed a sensor-based measurement prototype with a web dashboard for recording readings, displaying results and exporting CSV data.</p>
                             <p class="project-tech">Arduino Mega | Sensors | HTML | JavaScript</p>
                         </div>
                     </div>
                 </div>
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_2.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" target="_blank" rel="noopener">
-                                    Online Fraud Detection using Machine Learning
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" target="_blank" rel="noopener">Online Fraud Detection using Machine Learning</a></h3>
                             <p>Applied machine learning techniques to identify patterns associated with fraudulent transactions.</p>
                             <p class="project-tech">Python | Pandas | Scikit-learn | Machine Learning</p>
                         </div>
                     </div>
                 </div>
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_3.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" target="_blank" rel="noopener">
-                                    Music Store Data Analysis using SQL
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" target="_blank" rel="noopener">Music Store Data Analysis using SQL</a></h3>
                             <p>Analyzed music store data using SQL queries to explore business performance and answer analytical questions.</p>
                             <p class="project-tech">SQL | Joins | CTEs | Window Functions</p>
                         </div>
                     </div>
                 </div>
-    
-            </div>
-    
-            <br>
-    
-            <!-- Third row -->
-            <div class="row d-flex justify-content-center">
-    
-                <div class="col-md-4 d-flex ftco-animate">
+
+                <div class="col-md-4 d-flex ftco-animate mb-4">
                     <div class="blog-entry">
-                        <a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL"
-                           class="block-20 zoom-effect"
-                           style="background-image: url('images/proj_4.jpg');"
-                           target="_blank" rel="noopener"></a>
+                        <a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');" target="_blank" rel="noopener"></a>
                         <div class="text mt-3">
-                            <h3 class="heading">
-                                <a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" target="_blank" rel="noopener">
-                                    Talent Start – Web-Based Job Portal
-                                </a>
-                            </h3>
+                            <h3 class="heading"><a href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" target="_blank" rel="noopener">Talent Start – Web-Based Job Portal</a></h3>
                             <p>Developed a job portal connecting fresh graduates with employers through job postings, applications and application status tracking.</p>
                             <p class="project-tech">PHP | Laravel | MySQL | Web Development</p>
                         </div>
                     </div>
                 </div>
-    
+
             </div>
-    
         </div>
     </section>
 
-
-    <!-- Certifications -->
+    <!-- Certifications and Counters -->
     <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
         <div class="container">
             <div class="row d-md-flex align-items-center">
@@ -617,7 +727,7 @@
                 <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
                     <div class="block-18">
                         <div class="text">
-                            <strong class="number" data-number="8">0</strong>
+                            <strong class="number" data-number="6">0</strong>
                             <span>Projects & Applications</span>
                         </div>
                     </div>
@@ -635,7 +745,7 @@
             </div>
         </div>
 
-        <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+        <div class="ftco-section ftco-hireme img margin-top">
             <div class="row justify-content-center">
                 <div class="col-md-7 ftco-animate text-center">
                     <h2><span>Certifications & Professional Development</span></h2>
@@ -672,7 +782,7 @@
 
             <div class="row d-flex contact-info mb-5">
 
-                <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
                     <div class="align-self-stretch box p-4 text-center">
                         <div class="icon d-flex align-items-center justify-content-center">
                             <span class="icon-map-signs"></span>
@@ -682,7 +792,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
                     <div class="align-self-stretch box p-4 text-center">
                         <div class="icon d-flex align-items-center justify-content-center">
                             <span class="icon-phone2"></span>
@@ -692,21 +802,17 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
                     <div class="align-self-stretch box p-4 text-center">
                         <div class="icon d-flex align-items-center justify-content-center">
                             <span class="icon-paper-plane"></span>
                         </div>
                         <h3 class="mb-4">Email</h3>
-                        <p>
-                            <a href="mailto:lateshkarmalkar64@gmail.com">
-                                lateshkarmalkar64@gmail.com
-                            </a>
-                        </p>
+                        <p><a href="mailto:lateshkarmalkar64@gmail.com">lateshkarmalkar64@gmail.com</a></p>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+                <div class="col-md-6 col-lg-3 d-flex ftco-animate mb-3">
                     <div class="align-self-stretch box p-4 text-center">
                         <div class="icon d-flex align-items-center justify-content-center">
                             <span class="icon-globe"></span>
@@ -714,8 +820,7 @@
                         <h3 class="mb-4">Download Resume</h3>
                         <p>
                             <a href="images/Latesh Karmalkar.pdf"
-                               class="btn py-3 px-4"
-                               style="background-color:white;color:blue;border:2px solid blue;text-decoration:none;border-radius:6px;"
+                               class="btn btn-primary py-3 px-4"
                                target="_blank" rel="noopener">
                                 Resume
                             </a>
@@ -743,20 +848,17 @@
             <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
                 <li class="ftco-animate normal-txt">Find me on</li>
                 <li class="ftco-animate">
-                    <a href="https://www.linkedin.com/in/latesh-karmalkar-71701a27bs/"
-                       target="_blank" rel="noopener">
+                    <a href="https://www.linkedin.com/in/latesh-karmalkar-71701a27bs/" target="_blank" rel="noopener">
                         <span class="icon-linkedin"></span>
                     </a>
                 </li>
                 <li class="ftco-animate">
-                    <a href="https://github.com/lateshkarmalkar"
-                       target="_blank" rel="noopener">
+                    <a href="https://github.com/lateshkarmalkar" target="_blank" rel="noopener">
                         <span class="icon-github"></span>
                     </a>
                 </li>
                 <li class="ftco-animate">
-                    <a href="https://www.instagram.com/_lateshhhh_/"
-                       target="_blank" rel="noopener">
+                    <a href="https://www.instagram.com/_lateshhhh_/" target="_blank" rel="noopener">
                         <span class="icon-instagram"></span>
                     </a>
                 </li>
@@ -786,10 +888,11 @@
             <circle class="path-bg" cx="24" cy="24" r="22" fill="none"
                     stroke-width="4" stroke="#eeeeee"></circle>
             <circle class="path" cx="24" cy="24" r="22" fill="none"
-                    stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"></circle>
+                    stroke-width="4" stroke-miterlimit="10" stroke="#6F4E37"></circle>
         </svg>
     </div>
 
+    <!-- JavaScript -->
     <script src="js/jquery.min.js"></script>
     <script src="js/jquery-migrate-3.0.1.min.js"></script>
     <script src="js/popper.min.js"></script>
