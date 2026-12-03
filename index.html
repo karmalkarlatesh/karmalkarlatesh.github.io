@@ -263,6 +263,73 @@
             color: var(--charcoal);
         }
         
+        /* EXPERIENCE ROWS (full width, one under the other) */
+        .resume-wrap.exp-row {
+            flex-direction: row;
+            gap: 28px;
+        }
+
+        .exp-row .exp-meta {
+            flex: 0 0 270px;
+            border-right: 1px solid var(--border);
+            padding-right: 24px;
+        }
+
+        .exp-row .exp-meta .date {
+            display: block;
+            font-size: 18px;
+        }
+
+        .exp-row .exp-meta h2 {
+            font-size: 22px;
+            margin: 4px 0 6px;
+        }
+
+        .exp-row .exp-meta .position {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .exp-row .exp-meta p {
+            margin: 14px 0 0;
+        }
+
+        .exp-row .exp-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .exp-row .exp-body ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .exp-row .exp-body li {
+            margin-bottom: 7px;
+            break-inside: avoid;
+        }
+
+        @media (min-width: 992px) {
+            .exp-row .exp-body ul {
+                column-count: 2;
+                column-gap: 36px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .resume-wrap.exp-row {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .exp-row .exp-meta {
+                flex: none;
+                border-right: 0;
+                border-bottom: 1px solid var(--border);
+                padding: 0 0 12px;
+            }
+        }
+
         /* SKILLS */
         .progress-bar {
             background-color: var(--emerald) !important;
@@ -691,27 +758,34 @@
             <br>
 
             <div class="row">
-                <div class="col-md-6 col-lg-4 d-flex">
-                    <div class="resume-wrap ftco-animate">
-                        <span class="date">September 2026 – Present</span>
-                        <h2>Junior Data Analyst</h2>
-                        <span class="position">Global Technical Services | Mumbai</span>
-                        <span class="promo">Converted to full-time based on performance</span>
-                        <ul>
+                <div class="col-12 d-flex">
+                    <div class="resume-wrap exp-row ftco-animate">
+                        <div class="exp-meta">
+                            <span class="date">September 2026 – Present</span>
+                            <h2>Junior Data Analyst</h2>
+                            <span class="position">Global Technical Services | Mumbai</span>
+                            <span class="promo">Converted to full-time based on performance</span>
+                        </div>
+                        <div class="exp-body">
+                            <ul>
                             <li>Building a one-view laboratory dashboard that follows each sample from receipt to report-out, with site-wise monthly reports and normal, caution and critical status.</li>
                             <li>Showing the history of earlier critical reports and linking the dashboard to the TLM database to see the maintenance work done on the same equipment.</li>
                             <li>Tracking current-month lab workload: samples pending transaction, in validation 1 and completed.</li>
                             <li>Maintain dashboards and automation for sample tracking, turnaround time and site performance, and work on oil-analysis trends and equipment health scoring.</li>
                         </ul>
+                        </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 d-flex">
-                    <div class="resume-wrap ftco-animate">
-                        <span class="date">November 2025 – August 2026</span>
-                        <h2>Data Analyst Intern</h2>
-                        <span class="position">Global Technical Services | Mumbai</span>
-                        <ul>
+                <div class="col-12 d-flex">
+                    <div class="resume-wrap exp-row ftco-animate">
+                        <div class="exp-meta">
+                            <span class="date">November 2025 – August 2026</span>
+                            <h2>Data Analyst Intern</h2>
+                            <span class="position">Global Technical Services | Mumbai</span>
+                        </div>
+                        <div class="exp-body">
+                            <ul>
                             <li>Cleaned, processed and visualised laboratory data, finding correlations and meaningful insights.</li>
                             <li>Built a machine-condition scoring project on historical oil data: penalty-based oil and machine scores, rate-of-change checks, wear-part suggestions from element values and an overall machine rating, with a customer-feedback pipeline to train a model on whether the suggested part was right.</li>
                             <li>Built a multi-site lubrication dashboard for scheduled, completed, closed, overdue and unscheduled tickets, with monthly target vs actual, last due and last completed dates, and next planned dates from frequency.</li>
@@ -721,24 +795,29 @@
                             <li>Built an ICP data converter web app and a biometric attendance-to-Tally Excel automation that counts present, absent, half-day, early-leave and overtime.</li>
                             <li>Built a CBM vibration pipeline (gateway to MQTT server to listener to MongoDB) with a dashboard of readings per sensor ID, plotting velocity and acceleration.</li>
                         </ul>
+                        </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-4 d-flex">
-                    <div class="resume-wrap ftco-animate">
-                        <span class="date">May 2025 – July 2025</span>
-                        <h2>AI/ML Intern</h2>
-                        <span class="position">YBI Foundation</span>
-                        <ul>
+                <div class="col-12 d-flex">
+                    <div class="resume-wrap exp-row ftco-animate">
+                        <div class="exp-meta">
+                            <span class="date">May 2025 – July 2025</span>
+                            <h2>AI/ML Intern</h2>
+                            <span class="position">YBI Foundation</span>
+                            <p>
+                            <a href="images/internship.jpg" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener">
+                            View Certificate
+                            </a>
+                            </p>
+                        </div>
+                        <div class="exp-body">
+                            <ul>
                             <li>Experimented with machine learning algorithms including Logistic Regression, SVM and Random Forest.</li>
                             <li>Performed statistical analysis and model evaluation for predictive tasks.</li>
                             <li>Worked on data preparation, model tuning and performance comparison.</li>
                         </ul>
-                        <p>
-                            <a href="images/internship.jpg" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener">
-                                View Certificate
-                            </a>
-                        </p>
+                        </div>
                     </div>
                 </div>
             </div>
