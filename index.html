@@ -230,6 +230,18 @@
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
         }
         
+        .resume-wrap .promo {
+            display: inline-block;
+            align-self: flex-start;
+            margin: 8px 0 4px;
+            padding: 3px 10px;
+            border-radius: 12px;
+            background-color: var(--light-emerald);
+            color: #0E6F4C;
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+
         .resume-wrap li {
             font-size: 13.5px;
             line-height: 1.65;
@@ -684,11 +696,12 @@
                         <span class="date">September 2026 – Present</span>
                         <h2>Junior Data Analyst</h2>
                         <span class="position">Global Technical Services | Mumbai</span>
+                        <span class="promo">Converted to full-time based on performance</span>
                         <ul>
-                            <li>Develop and maintain analytical dashboards for laboratory and operational data.</li>
-                            <li>Work on historical oil-analysis trends, equipment health scoring and predictive maintenance insights.</li>
-                            <li>Integrate laboratory systems with database-driven applications and reporting workflows.</li>
-                            <li>Build automation pipelines and dashboards for sample tracking, turnaround time and site performance.</li>
+                            <li>Building a one-view laboratory dashboard that follows each sample from receipt to report-out, with site-wise monthly reports and normal, caution and critical status.</li>
+                            <li>Showing the history of earlier critical reports and linking the dashboard to the TLM database to see the maintenance work done on the same equipment.</li>
+                            <li>Tracking current-month lab workload: samples pending transaction, in validation 1 and completed.</li>
+                            <li>Maintain dashboards and automation for sample tracking, turnaround time and site performance, and work on oil-analysis trends and equipment health scoring.</li>
                         </ul>
                     </div>
                 </div>
@@ -699,10 +712,14 @@
                         <h2>Data Analyst Intern</h2>
                         <span class="position">Global Technical Services | Mumbai</span>
                         <ul>
-                            <li>Developed a sample-tracking dashboard using Laravel, MySQL and Chart.js.</li>
-                            <li>Created scheduled email alerts and automated reporting workflows.</li>
-                            <li>Built Power BI dashboards to analyze turnaround time and operational performance.</li>
-                            <li>Supported data validation, reporting, predictive analytics and process automation.</li>
+                            <li>Cleaned, processed and visualised laboratory data, finding correlations and meaningful insights.</li>
+                            <li>Built a machine-condition scoring project on historical oil data: penalty-based oil and machine scores, rate-of-change checks, wear-part suggestions from element values and an overall machine rating, with a customer-feedback pipeline to train a model on whether the suggested part was right.</li>
+                            <li>Built a multi-site lubrication dashboard for scheduled, completed, closed, overdue and unscheduled tickets, with monthly target vs actual, last due and last completed dates, and next planned dates from frequency.</li>
+                            <li>Built a multi-site sample-tracking dashboard in Laravel, MySQL and Chart.js that tracks 30,000+ lubricant oil samples across 150+ sites through 4 stages, with company, site and lab filters, Excel export and a 4-level ageing alert for delayed samples.</li>
+                            <li>Automated delay follow-up with a scheduled e-mail alert system (3 runs a day, Mon&ndash;Sat) that escalates to more recipients at 2, 3 and 4+ days, with reply and open tracking and a searchable mail log.</li>
+                            <li>Analysed turnaround time and site performance in Power BI: dispatch to received, received to report and report to published, lot-wise delays, A and B grade sites, integrated vs grinding units, and points per worker.</li>
+                            <li>Built an ICP data converter web app and a biometric attendance-to-Tally Excel automation that counts present, absent, half-day, early-leave and overtime.</li>
+                            <li>Built a CBM vibration pipeline (gateway to MQTT server to listener to MongoDB) with a dashboard of readings per sensor ID, plotting velocity and acceleration.</li>
                         </ul>
                     </div>
                 </div>
