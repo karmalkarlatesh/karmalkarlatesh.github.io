@@ -526,6 +526,38 @@
             }
         }
 
+
+        /* ===== 3D DEPTH (light) ===== */
+        .resume-wrap, .blog-entry {
+            transform-style: preserve-3d;
+            transition: transform .25s ease, box-shadow .25s ease;
+            will-change: transform;
+        }
+        .resume-wrap.is-tilting, .blog-entry.is-tilting {
+            transition: transform .08s linear, box-shadow .25s ease;
+            box-shadow: 0 2px 4px rgba(37,42,46,.06), 0 12px 24px rgba(37,42,46,.10), 0 28px 48px rgba(21,150,107,.12) !important;
+        }
+        .resume-wrap .exp-meta h2, .resume-wrap .exp-meta .date,
+        .blog-entry h3 { transform: translateZ(18px); }
+        .about-img img, .about-img .img-fluid {
+            box-shadow: 0 2px 4px rgba(37,42,46,.08), 0 14px 28px rgba(37,42,46,.14), 0 30px 60px rgba(21,150,107,.16) !important;
+            animation: floatY 6s ease-in-out infinite;
+        }
+        @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        .skill-tags span { transition: transform .2s ease, box-shadow .2s ease; }
+        .skill-tags span:hover { transform: translateY(-3px); box-shadow: 0 8px 16px rgba(21,150,107,.18); }
+        .show-more-btn {
+            display: inline-block; margin-top: 8px; padding: 7px 18px;
+            background: var(--light-emerald); color: var(--emerald);
+            border: 1px solid var(--emerald); border-radius: 30px;
+            font-size: 13px; font-weight: 600; cursor: pointer;
+        }
+        .show-more-btn:hover { background: var(--emerald); color: var(--white); }
+        .exp-body li.extra-hidden { display: none; }
+        @media (prefers-reduced-motion: reduce) {
+            .about-img img, .about-img .img-fluid { animation: none; }
+            .resume-wrap, .blog-entry { transition: none; }
+        }
     </style>
 </head>
 
@@ -758,8 +790,8 @@
             <br>
 
             <div class="row">
-                <div class="col-12 d-flex">
-                    <div class="resume-wrap exp-row ftco-animate">
+                <div class="col-12 d-flex ftco-animate">
+                    <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">September 2026 – Present</span>
                             <h2>Junior Data Analyst</h2>
@@ -777,8 +809,8 @@
                     </div>
                 </div>
 
-                <div class="col-12 d-flex">
-                    <div class="resume-wrap exp-row ftco-animate">
+                <div class="col-12 d-flex ftco-animate">
+                    <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">November 2025 – August 2026</span>
                             <h2>Data Analyst Intern</h2>
@@ -799,8 +831,8 @@
                     </div>
                 </div>
 
-                <div class="col-12 d-flex">
-                    <div class="resume-wrap exp-row ftco-animate">
+                <div class="col-12 d-flex ftco-animate">
+                    <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">May 2025 – July 2025</span>
                             <h2>AI/ML Intern</h2>
@@ -831,8 +863,8 @@
             <br>
 
             <div class="row">
-                <div class="col-md-6 d-flex">
-                    <div class="resume-wrap ftco-animate">
+                <div class="col-md-6 d-flex ftco-animate">
+                    <div class="resume-wrap">
                         <span class="date">2022 – 2025</span>
                         <h2>Bachelor of Science in Information Technology</h2>
                         <span class="position">Vidyalankar School of Information Technology</span>
@@ -840,8 +872,8 @@
                     </div>
                 </div>
 
-                <div class="col-md-6 d-flex">
-                    <div class="resume-wrap ftco-animate">
+                <div class="col-md-6 d-flex ftco-animate">
+                    <div class="resume-wrap">
                         <span class="date">2020 – 2022</span>
                         <h2>Higher Secondary School</h2>
                         <span class="position">Guru Nanak Khalsa College</span>
@@ -1124,5 +1156,43 @@
     <script src="js/scrollax.min.js"></script>
     <script src="js/main.js"></script>
 
+
+    <script>
+    (function () {
+        // Show more / less for long bullet lists
+        document.querySelectorAll('.exp-body ul').forEach(function (ul) {
+            var li = ul.querySelectorAll('li');
+            if (li.length <= 5) return;
+            for (var i = 5; i < li.length; i++) li[i].classList.add('extra-hidden');
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'show-more-btn';
+            b.textContent = 'Show more (' + (li.length - 5) + ')';
+            var open = false;
+            b.addEventListener('click', function () {
+                open = !open;
+                for (var i = 5; i < li.length; i++) li[i].classList.toggle('extra-hidden', !open);
+                b.textContent = open ? 'Show less' : 'Show more (' + (li.length - 5) + ')';
+            });
+            ul.parentNode.appendChild(b);
+        });
+        // Tilt on hover (mouse devices only, no reduced-motion)
+        if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        document.querySelectorAll('.resume-wrap, .blog-entry').forEach(function (el) {
+            var wide = el.classList.contains('exp-row');
+            var max = wide ? 2.2 : 6;
+            el.addEventListener('mousemove', function (e) {
+                var r = el.getBoundingClientRect();
+                var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+                el.classList.add('is-tilting');
+                el.style.transform = 'perspective(1000px) rotateX(' + (-y * max).toFixed(2) + 'deg) rotateY(' + (x * max).toFixed(2) + 'deg) translateZ(0)';
+            });
+            el.addEventListener('mouseleave', function () {
+                el.classList.remove('is-tilting');
+                el.style.transform = '';
+            });
+        });
+    })();
+    </script>
 </body>
 </html>
