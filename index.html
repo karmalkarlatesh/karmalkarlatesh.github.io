@@ -586,30 +586,6 @@
             .hero .slider-text { padding-top: 80px; align-items: center !important; }
             .hero .one-forth { padding-bottom: 30px; }
         }
-
-        /* ===== EXPERIENCE TABS ===== */
-        .exp-tabs { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
-        .exp-tab {
-            flex: 1 1 220px; max-width: 300px; text-align: left; cursor: pointer;
-            background: var(--white); border: 1px solid var(--border); border-radius: 12px;
-            padding: 14px 18px; display: flex; flex-direction: column; gap: 2px;
-            transition: all .2s ease; box-shadow: 0 2px 8px rgba(37,42,46,.04);
-        }
-        .exp-tab b { color: var(--heading); font-size: 15px; font-weight: 600; }
-        .exp-tab small { color: var(--text); font-size: 12px; }
-        .exp-tab:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(37,42,46,.10); }
-        .exp-tab.active { background: var(--emerald); border-color: var(--emerald); box-shadow: 0 10px 22px rgba(21,150,107,.28); }
-        .exp-tab.active b, .exp-tab.active small { color: var(--white); }
-        .exp-pane { display: none; }
-        .exp-pane.active { display: flex; animation: paneIn .35s ease; }
-        @keyframes paneIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-        .exp-pane .resume-wrap.exp-row { padding: 32px; transform: none !important; }
-        .exp-pane .exp-meta .date, .exp-pane .exp-meta .position, .exp-pane .exp-meta .promo { display: block; margin-bottom: 8px; }
-        @media (min-width: 992px) {
-            .exp-row .exp-body ul { column-count: 1 !important; }
-            .exp-row .exp-body li { font-size: 15px; line-height: 1.75; margin-bottom: 12px; }
-        }
-        @media (max-width: 575px) { .exp-tab { flex: 1 1 100%; max-width: none; } }
     </style>
 </head>
 
@@ -841,14 +817,8 @@
             </div>
             <br>
 
-            <div class="exp-tabs" role="tablist">
-                <button type="button" class="exp-tab active" data-pane="0" role="tab"><b>Junior Data Analyst</b><small>Sep 2026 – Present</small></button>
-                <button type="button" class="exp-tab" data-pane="1" role="tab"><b>Data Analyst Intern</b><small>Nov 2025 – Aug 2026</small></button>
-                <button type="button" class="exp-tab" data-pane="2" role="tab"><b>AI/ML Intern</b><small>May 2025 – Jul 2025</small></button>
-            </div>
-
             <div class="row">
-                <div class="col-12 d-flex exp-pane active" id="exp-pane-0" role="tabpanel">
+                <div class="col-12 d-flex ftco-animate">
                     <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">September 2026 – Present</span>
@@ -867,7 +837,7 @@
                     </div>
                 </div>
 
-                <div class="col-12 d-flex exp-pane" id="exp-pane-1" role="tabpanel">
+                <div class="col-12 d-flex ftco-animate">
                     <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">November 2025 – August 2026</span>
@@ -889,7 +859,7 @@
                     </div>
                 </div>
 
-                <div class="col-12 d-flex exp-pane" id="exp-pane-2" role="tabpanel">
+                <div class="col-12 d-flex ftco-animate">
                     <div class="resume-wrap exp-row">
                         <div class="exp-meta">
                             <span class="date">May 2025 – July 2025</span>
@@ -1218,7 +1188,7 @@
     <script>
     (function () {
         // Show more / less for long bullet lists
-        document.querySelectorAll('.exp-body-never ul').forEach(function (ul) {
+        document.querySelectorAll('.exp-body ul').forEach(function (ul) {
             var li = ul.querySelectorAll('li');
             if (li.length <= 5) return;
             for (var i = 5; i < li.length; i++) li[i].classList.add('extra-hidden');
@@ -1236,7 +1206,7 @@
         // Tilt on hover (mouse devices only, no reduced-motion)
         if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        document.querySelectorAll('.resume-wrap:not(.exp-row), .blog-entry').forEach(function (el) {
+        document.querySelectorAll('.resume-wrap, .blog-entry').forEach(function (el) {
             var wide = el.classList.contains('exp-row');
             var max = wide ? 2.2 : 6;
             el.addEventListener('mousemove', function (e) {
@@ -1248,18 +1218,6 @@
             el.addEventListener('mouseleave', function () {
                 el.classList.remove('is-tilting');
                 el.style.transform = '';
-            });
-        });
-    })();
-    </script>
-    <script>
-    (function () {
-        var tabs = document.querySelectorAll('.exp-tab'), panes = document.querySelectorAll('.exp-pane');
-        tabs.forEach(function (t) {
-            t.addEventListener('click', function () {
-                var n = t.getAttribute('data-pane');
-                tabs.forEach(function (x) { x.classList.toggle('active', x === t); });
-                panes.forEach(function (p, i) { p.classList.toggle('active', String(i) === n); });
             });
         });
     })();
