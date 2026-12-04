@@ -558,6 +558,34 @@
             .about-img img, .about-img .img-fluid { animation: none; }
             .resume-wrap, .blog-entry { transition: none; }
         }
+
+        /* ===== FULL-SCREEN HERO + MORE SPACE ===== */
+        html, body { overflow-x: hidden; max-width: 100%; }
+        .hero,
+        .hero .home-slider,
+        .hero .owl-stage-outer,
+        .hero .owl-stage,
+        .hero .owl-item,
+        .hero .slider-item,
+        .hero .slider-text,
+        .hero .js-fullheight {
+            min-height: 100vh !important;
+            min-height: 100svh !important;
+        }
+        .hero .slider-text { padding-top: 90px; }
+        .hero .one-forth { padding-bottom: 60px; }
+        .hero .text { max-width: 540px; }
+        .hero .subheading { letter-spacing: 4px; margin-bottom: 6px; }
+        .hero h1 { font-size: clamp(38px, 5vw, 64px); line-height: 1.15; margin: 14px 0 20px !important; }
+        .hero #typing-animation { display: block; min-height: 1.7em; font-size: 20px; font-weight: 500; margin-bottom: 22px; }
+        .hero .text br { display: none; }
+        .hero h2 { font-size: clamp(20px, 2vw, 26px); line-height: 1.5; margin-bottom: 40px; max-width: 480px; }
+        .hero .text p:last-child { display: flex; flex-wrap: wrap; gap: 16px; margin: 0; }
+        .hero .text p:last-child .btn { margin: 0 !important; }
+        @media (max-width: 767px) {
+            .hero .slider-text { padding-top: 80px; align-items: center !important; }
+            .hero .one-forth { padding-bottom: 30px; }
+        }
     </style>
 </head>
 
