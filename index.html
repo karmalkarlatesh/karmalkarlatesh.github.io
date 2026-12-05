@@ -515,7 +515,7 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
       <label>Message<textarea name="message" id="fm" rows="5" placeholder="Tell me about the role, internship or project idea..." required></textarea></label>
       <div class="fact">
         <button class="btn primary" type="submit">➤ Send Message</button>
-        <a class="direct" id="direct" href="mailto:lateshkarmalkar64@gmail.com">Or open direct email client →</a>
+        <a class="direct" id="direct" href="https://mail.google.com/mail/?view=cm&fs=1&to=lateshkarmalkar64@gmail.com&su=Hello%20Latesh" target="_blank" rel="noopener">Or write an email directly →</a>
       </div>
       <p class="fmsg" id="fmsg" role="status"></p>
     </form>
@@ -681,8 +681,10 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
         .catch(function(){msg.style.color='#ff8a8a';msg.textContent='Could not send. Please use the email link instead.'});
     }else{
       var body='Name: '+n.value+'\nEmail: '+m.value+'\n\n'+t.value;
-      location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Portfolio message from '+n.value)+'&body='+encodeURIComponent(body);
-      msg.style.color='';msg.textContent='Opening your email app…';
+      var g='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(MAIL)+'&su='+encodeURIComponent('Portfolio message from '+n.value)+'&body='+encodeURIComponent(body);
+      var w=window.open(g,'_blank','noopener');
+      if(!w){location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Portfolio message from '+n.value)+'&body='+encodeURIComponent(body)}
+      msg.style.color='';msg.innerHTML='Opening Gmail with your message. No Gmail? Copy my email: <b>'+MAIL+'</b>';
     }});
 })();
 </script>
