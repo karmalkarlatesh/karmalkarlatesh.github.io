@@ -287,6 +287,86 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
 @keyframes pulse{50%{opacity:.35}}
 @media (max-width:1100px){.opento{display:none}}
 @media (max-width:860px){.nav .wrap{display:flex}.burger{margin-left:auto}}
+
+/* ANIMATED PROJECT VISUALS */
+.pshot,.mshot{background:radial-gradient(120% 120% at 20% 0%,rgba(var(--emrgb),.14),transparent 55%),linear-gradient(135deg,#0b1522,#120f26)!important}
+.viz{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4%;padding:5% 6%;font:500 10px 'JetBrains Mono',monospace;color:var(--mut);z-index:1}
+.mshot{position:relative;overflow:hidden}
+.viz *{box-sizing:border-box}
+.vbox{border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(8,12,16,.75);padding:8px 10px}
+.vbar{height:6px;border-radius:4px;background:rgba(255,255,255,.14)}
+.vbar.em{background:var(--em)} .vbar.vi{background:var(--vi)} .vbar.cy{background:var(--cy)}
+@keyframes vlit{0%,12%{opacity:.25;transform:translateX(-4px)}28%,86%{opacity:1;transform:none}100%{opacity:.25}}
+@keyframes vfall{0%{transform:translateY(0)}78%{transform:translateY(112px)}100%{transform:translateY(112px);opacity:.2}}
+@keyframes vpulse{50%{transform:scale(1.25);opacity:.7}}
+@keyframes vdot{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(44px);opacity:0}}
+@keyframes vtype{0%{width:0}35%,100%{width:100%}}
+@keyframes vgrow{0%,10%{transform:scaleY(.08)}45%,100%{transform:scaleY(1)}}
+@keyframes vgrowx{0%,10%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+@keyframes vwave{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes vblink{50%{opacity:.2}}
+@keyframes vscan{0%{top:0}100%{top:100%}}
+@keyframes vflag{0%,35%{opacity:0;transform:scale(.8)}45%,80%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes vslide{0%{opacity:0;transform:translateX(-18px)}20%,85%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes vstep{0%,12%{background:#1b2530;border-color:rgba(255,255,255,.2);box-shadow:none}30%,100%{background:var(--em);border-color:var(--em);box-shadow:0 0 14px var(--em)}}
+@keyframes vtyping{0%,30%{opacity:1}40%,100%{opacity:0}}
+@keyframes vans{0%,35%{opacity:0;transform:translateY(4px)}50%,90%{opacity:1;transform:none}100%{opacity:0}}
+/* v1 viscosity */
+.v1 .tube{position:relative;width:54px;height:150px;flex:none;border:2px solid rgba(255,255,255,.4);border-top:0;border-radius:0 0 28px 28px;background:linear-gradient(rgba(var(--emrgb),.05),rgba(var(--emrgb),.3))}
+.v1 .tube:before{content:"";position:absolute;left:-8px;right:-8px;top:-2px;height:2px;background:rgba(255,255,255,.4)}
+.v1 .sen{position:absolute;left:-10px;right:-10px;height:3px;background:var(--cy);box-shadow:0 0 10px var(--cy)}
+.v1 .ball{position:absolute;left:50%;top:6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#9fb0bb 60%,#566873);animation:vfall 5s ease-in infinite}
+.v1 .rows{display:grid;gap:7px;min-width:150px}
+.v1 .rows .vbox{display:flex;justify-content:space-between;gap:12px;animation:vlit 5s ease infinite}
+.v1 .rows .vbox:nth-child(2){animation-delay:.5s}.v1 .rows .vbox:nth-child(3){animation-delay:1s}.v1 .rows .vbox:nth-child(4){animation-delay:1.5s}
+.v1 b{color:var(--tx);font-weight:600}
+/* v2 rag */
+.v2 .doc{width:46px;height:60px;flex:none;display:grid;gap:5px;align-content:center}
+.v2 .arr{position:relative;width:44px;height:2px;flex:none;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 4px,transparent 4px 8px)}
+.v2 .arr i{position:absolute;left:0;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy);animation:vdot 2s linear infinite}
+.v2 .arr.b i{animation-delay:1s}
+.v2 svg{width:70px;height:70px;flex:none}
+.v2 svg circle{fill:var(--em);animation:vpulse 2s ease infinite;transform-origin:center;transform-box:fill-box}
+.v2 svg circle:nth-of-type(2){animation-delay:.4s;fill:var(--cy)}.v2 svg circle:nth-of-type(3){animation-delay:.8s;fill:var(--vi)}.v2 svg circle:nth-of-type(4){animation-delay:1.2s}
+.v2 svg line{stroke:rgba(255,255,255,.35);stroke-width:1.5}
+.v2 .chat{width:96px;flex:none;display:grid;gap:6px}
+.v2 .typing{display:flex;gap:4px;animation:vtyping 4s infinite}.v2 .typing i{width:6px;height:6px;border-radius:50%;background:var(--em);animation:vblink 1s infinite}.v2 .typing i:nth-child(2){animation-delay:.2s}.v2 .typing i:nth-child(3){animation-delay:.4s}
+.v2 .ans{display:grid;gap:5px;animation:vans 4s infinite;margin-top:-14px}
+/* v3 interview */
+.v3 .cam{position:relative;width:96px;height:104px;flex:none;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(8,12,16,.75)}
+.v3 .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--em),var(--vi))}
+.v3 .rec{position:absolute;left:8px;top:8px;display:flex;gap:5px;align-items:center;font-size:8px;color:#ff7a7a}.v3 .rec i{width:7px;height:7px;border-radius:50%;background:#ff4d4d;animation:vblink 1s infinite}
+.v3 .wave{position:absolute;left:10px;right:10px;bottom:8px;height:18px;display:flex;gap:3px;align-items:flex-end}
+.v3 .wave i{flex:1;height:100%;border-radius:2px;background:var(--cy);transform-origin:bottom;animation:vwave 1s ease-in-out infinite}
+.v3 .wave i:nth-child(2n){animation-delay:.15s}.v3 .wave i:nth-child(3n){animation-delay:.3s}.v3 .wave i:nth-child(5n){animation-delay:.45s}
+.v3 .eval{display:grid;gap:9px;min-width:130px}
+.v3 .eval .vbar{height:7px;transform-origin:left;animation:vgrowx 4s ease infinite}.v3 .eval .vbar:nth-of-type(2){animation-delay:.4s}.v3 .eval .vbar:nth-of-type(3){animation-delay:.8s}
+.v3 small{font-size:9px;color:var(--tx)}
+/* v4 fraud */
+.v4 .tx{position:relative;width:min(280px,100%);display:grid;gap:7px}
+.v4 .row{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid rgba(255,255,255,.1);border-radius:8px;background:rgba(8,12,16,.75)}
+.v4 .row .vbar{flex:1}.v4 .row em{font-style:normal;color:var(--tx);min-width:44px;text-align:right}
+.v4 .flag{position:absolute;right:68px;top:50%;margin-top:-9px;padding:2px 8px;border-radius:999px;background:rgba(255,77,77,.18);border:1px solid #ff6b6b;color:#ff8a8a;font-size:8px;opacity:0;animation:vflag 4s infinite}
+.v4 .row.f{position:relative}.v4 .row.f .flag{animation-delay:.9s}.v4 .row.f.two .flag{animation-delay:2s}
+.v4 .scan{position:absolute;left:-6px;right:-6px;height:2px;background:var(--cy);box-shadow:0 0 14px 2px var(--cy);animation:vscan 4s linear infinite}
+/* v5 sql */
+.v5 .code{width:58%;display:grid;gap:5px;font-size:9.5px;line-height:1.5}
+.v5 .code span{display:block;overflow:hidden;white-space:nowrap;width:0;animation:vtype 6s steps(28) infinite}
+.v5 .code span:nth-child(2){animation-delay:.6s}.v5 .code span:nth-child(3){animation-delay:1.2s}.v5 .code span:nth-child(4){animation-delay:1.8s}
+.v5 .k{color:var(--vi)}.v5 .s{color:var(--em)}
+.v5 .chart{flex:1;height:100px;display:flex;align-items:flex-end;gap:7px;border-left:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2);padding:0 6px}
+.v5 .chart i{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(var(--cy),var(--em));transform-origin:bottom;animation:vgrow 4s ease infinite}
+.v5 .chart i:nth-child(1){height:90%}.v5 .chart i:nth-child(2){height:70%;animation-delay:.2s}.v5 .chart i:nth-child(3){height:52%;animation-delay:.4s}.v5 .chart i:nth-child(4){height:38%;animation-delay:.6s}.v5 .chart i:nth-child(5){height:24%;animation-delay:.8s}
+/* v6 job portal */
+.v6 .jobs{display:grid;gap:7px;width:46%}
+.v6 .job2{display:grid;gap:5px;animation:vslide 5s infinite}.v6 .job2:nth-child(2){animation-delay:.5s}.v6 .job2:nth-child(3){animation-delay:1s}
+.v6 .track{position:relative;flex:1;display:flex;justify-content:space-between;align-items:center;padding-top:4px}
+.v6 .track:before{content:"";position:absolute;left:8px;right:8px;top:14px;height:2px;background:rgba(255,255,255,.18)}
+.v6 .stp{position:relative;display:grid;gap:6px;justify-items:center;font-size:8.5px}
+.v6 .stp i{width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.2);background:#1b2530;animation:vstep 5s infinite both}
+.v6 .stp:nth-child(2) i{animation-delay:1s}.v6 .stp:nth-child(3) i{animation-delay:2s}
+.viz.fit{transform-origin:center}
+@media (max-width:620px){.viz{transform:scale(.88)}}
 </style>
 </head>
 <body>
@@ -548,38 +628,47 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
 
 
   // projects
+
+  var V={
+   v1:'<div class="viz v1"><div class="tube"><span class="sen" style="top:42px"></span><span class="sen" style="top:104px"></span><span class="ball"></span></div><div class="rows"><div class="vbox">Passing sensor 1 <b>0.147 s</b></div><div class="vbox">Between sensors <b>1.475 s</b></div><div class="vbox">Passing sensor 2 <b>0.042 s</b></div><div class="vbox" style="border-color:var(--em)">Total <b style="color:var(--em)">1.664 s</b></div></div></div>',
+   v2:'<div class="viz v2"><div class="doc"><i class="vbar em"></i><i class="vbar"></i><i class="vbar"></i><i class="vbar"></i></div><div class="arr"><i></i></div><svg viewBox="0 0 70 70"><line x1="14" y1="35" x2="35" y2="14"/><line x1="35" y1="14" x2="56" y2="35"/><line x1="14" y1="35" x2="35" y2="56"/><line x1="35" y1="56" x2="56" y2="35"/><line x1="35" y1="14" x2="35" y2="56"/><circle cx="14" cy="35" r="5"/><circle cx="35" cy="14" r="5"/><circle cx="56" cy="35" r="5"/><circle cx="35" cy="56" r="5"/></svg><div class="arr b"><i></i></div><div class="chat vbox"><div class="typing"><i></i><i></i><i></i></div><div class="ans"><i class="vbar cy" style="width:90%"></i><i class="vbar" style="width:70%"></i><i class="vbar" style="width:50%"></i></div></div></div>',
+   v3:'<div class="viz v3"><div class="cam"><span class="rec"><i></i>REC</span><span class="av"></span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="eval"><small>Answer evaluation</small><i class="vbar em" style="width:88%"></i><i class="vbar cy" style="width:72%"></i><i class="vbar vi" style="width:80%"></i></div></div>',
+   v4:'<div class="viz v4"><div class="tx"><span class="scan"></span><div class="row"><i class="vbar"></i><em>₹1,240</em></div><div class="row f"><i class="vbar"></i><em>₹98,000</em><span class="flag">⚠ FRAUD</span></div><div class="row"><i class="vbar"></i><em>₹560</em></div><div class="row f two"><i class="vbar"></i><em>₹72,500</em><span class="flag">⚠ FRAUD</span></div></div></div>',
+   v5:'<div class="viz v5"><div class="code vbox"><span><b class="k">SELECT</b> artist, <b class="k">SUM</b>(total)</span><span><b class="k">FROM</b> invoice i</span><span><b class="k">JOIN</b> track t <b class="k">ON</b> t.id = i.id</span><span><b class="k">ORDER BY</b> <b class="s">sales DESC</b>;</span></div><div class="chart"><i></i><i></i><i></i><i></i><i></i></div></div>',
+   v6:'<div class="viz v6"><div class="jobs"><div class="vbox job2"><i class="vbar em" style="width:70%"></i><i class="vbar" style="width:45%"></i></div><div class="vbox job2"><i class="vbar cy" style="width:60%"></i><i class="vbar" style="width:50%"></i></div><div class="vbox job2"><i class="vbar vi" style="width:76%"></i><i class="vbar" style="width:40%"></i></div></div><div class="track"><div class="stp"><i></i>Applied</div><div class="stp"><i></i>Review</div><div class="stp"><i></i>Offer</div></div></div>'
+  };
   var P=[
-   {cat:'IoT & Instrumentation',t:'Falling Ball Viscosity Timer',role:'Hardware & Dashboard Developer',img:'images/proj_3.png',
+   {cat:'IoT & Instrumentation',t:'Falling Ball Viscosity Timer',role:'Hardware & Dashboard Developer',v:'v1',
     d:'Arduino Mega timing system with two proximity sensors that measures how long a steel ball takes to fall through a liquid sample, with an offline web dashboard for live timing, per-sample logs and CSV export.',
     o:'A falling-ball timer for viscosity testing. Two inductive proximity sensors record when the ball enters and leaves each sensor, and the dashboard logs every drop against a sample ID.',
     c:['Wired two proximity sensors to an Arduino Mega and wrote interrupt-based timing for four points (t1 to t4) per drop.','Built an offline dashboard with a test-tube animation, live timing, per-sample history and CSV export.','Packaged the dashboard as a single offline file that opens like an app, so it can be shared easily.'],
     sys:'Proximity sensors → Arduino Mega (interrupt timing) → serial at 9600 baud → browser dashboard (Web Serial API, local storage).',
     tech:['Arduino Mega','Proximity Sensors','HTML','JavaScript'],url:'https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype'},
-   {cat:'AI · Local RAG Application',t:'Smart Document Insights',role:'Developer',img:'images/proj_1.png',
+   {cat:'AI · Local RAG Application',t:'Smart Document Insights',role:'Developer',v:'v2',
     d:'Local document Q&A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.',
     o:'A private, locally hosted assistant that answers questions from your own documents without sending data to an outside service.',
     c:['Built a FastAPI backend that accepts PDF, DOCX and Excel files.','Used Sentence Transformers and ChromaDB to search the documents for relevant passages.','Generated answers with Llama 3.1 running locally through Ollama.'],
     sys:'Documents → text extraction → embeddings in ChromaDB → retrieval → Llama 3.1 (Ollama) → answer.',
     tech:['Python','FastAPI','RAG','ChromaDB','Ollama'],url:'https://github.com/lateshkarmalkar/Smart-Document-Insights'},
-   {cat:'AI · Hiring Tech',t:'AI Interview & Candidate Assessment',role:'Developer',img:'images/proj_2.png',
+   {cat:'AI · Hiring Tech',t:'AI Interview & Candidate Assessment',role:'Developer',v:'v3',
     d:'FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.',
     o:'An interview platform that matches a resume to a job description, asks questions, records the interview and scores the answers.',
     c:['Analysed resumes against job descriptions and generated interview questions.','Added camera and microphone recording with automatic transcription.','Built answer evaluation and scoring using a locally hosted language model.'],
     sys:'Resume + job description → LLM (Ollama) → questions → recorded answers → transcription → scoring, served by FastAPI.',
     tech:['Python','FastAPI','LLM','Ollama'],url:'https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System'},
-   {cat:'Machine Learning',t:'Online Fraud Detection',role:'Data Analyst',img:'images/proj_4.png',
+   {cat:'Machine Learning',t:'Online Fraud Detection',role:'Data Analyst',v:'v4',
     d:'Applied machine learning techniques to identify patterns associated with fraudulent transactions.',
     o:'A machine-learning notebook that looks for patterns in transaction data that separate fraudulent payments from genuine ones.',
     c:['Prepared and explored transaction data with Pandas.','Applied machine-learning models in Scikit-learn to identify fraud patterns.','Documented the full workflow in a Jupyter notebook.'],
     sys:'Transaction data → cleaning and exploration → model training (Scikit-learn) → evaluation.',
     tech:['Python','Pandas','Scikit-learn','Machine Learning'],url:'https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb'},
-   {cat:'SQL · Data Analysis',t:'Music Store Data Analysis',role:'Data Analyst',img:'images/proj_5.png',
+   {cat:'SQL · Data Analysis',t:'Music Store Data Analysis',role:'Data Analyst',v:'v5',
     d:'Analysed music store data using SQL queries to explore business performance and answer analytical questions.',
     o:'A set of SQL queries on a music store database that answer business questions about sales and performance.',
     c:['Wrote queries using joins, CTEs and window functions.','Answered analytical questions about the store\'s business performance.','Shared the full query file on GitHub.'],
     sys:'Relational music-store database → SQL (joins, CTEs, window functions) → business insights.',
     tech:['SQL','Joins','CTEs','Window Functions'],url:'https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt'},
-   {cat:'Web Platform',t:'Talent Start – Job Portal',role:'Developer',img:'images/proj_6.png',
+   {cat:'Web Platform',t:'Talent Start – Job Portal',role:'Developer',v:'v6',
     d:'Job portal connecting fresh graduates with employers through job postings, applications and application status tracking.',
     o:'A web portal where employers post jobs and fresh graduates apply and follow the status of their applications.',
     c:['Built job posting and application features for employers and candidates.','Added application status tracking.','Developed the back end in PHP and Laravel with a MySQL database.'],
@@ -591,14 +680,14 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
   P.forEach(function(p,i){
     var n=('0'+(i+1)).slice(-2),el=document.createElement('article');
     el.className='glass pcard reveal';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label','Open project: '+p.t);
-    el.innerHTML='<div class="pshot" style="background-image:url(\''+p.img+'\')"></div><div class="pbody"><div class="plabel">'+n+' · '+esc(p.cat)+'</div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><div class="pills">'+p.tech.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div><div class="pfoot"><span>'+esc(p.role)+'</span><span class="btn primary">View Project ↗</span></div></div>';
+    el.innerHTML='<div class="pshot">'+V[p.v]+'</div><div class="pbody"><div class="plabel">'+n+' · '+esc(p.cat)+'</div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><div class="pills">'+p.tech.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div><div class="pfoot"><span>'+esc(p.role)+'</span><span class="btn primary">View Project ↗</span></div></div>';
     el.addEventListener('click',function(){openP(i,el)});
     el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openP(i,el)}});
     grid.appendChild(el);io.observe(el);
   });
   function openP(i,from){var p=P[i];lastFocus=from;
     $('#mlabel').textContent=('0'+(i+1)).slice(-2)+' · PROJECT · '+p.cat;$('#mtitle').textContent=p.t;$('#mrole').textContent=p.role;
-    $('#mshot').style.backgroundImage="url('"+p.img+"')";$('#mover').textContent=p.o;
+    $('#mshot').innerHTML=V[p.v];$('#mover').textContent=p.o;
     $('#mcont').innerHTML=p.c.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
     $('#msys').textContent=p.sys;$('#mtech').innerHTML=p.tech.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
     $('#mlink').href=p.url;
