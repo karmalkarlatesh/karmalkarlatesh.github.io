@@ -239,6 +239,42 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
 @media (max-width:1000px){.cgrid{grid-template-columns:1fr}}
 @media (max-width:620px){.two,.frow{grid-template-columns:1fr}}
 
+
+/* PROJECT CARDS + MODAL */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.pcard{padding:18px;display:flex;flex-direction:column;cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s}
+.pcard:hover{transform:translateY(-6px);border-color:rgba(var(--emrgb),.6);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 40px rgba(var(--emrgb),.14)}
+.pshot{height:200px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(135deg,#0d1f33,#1a1233);background-size:cover;background-position:center top;position:relative;overflow:hidden}
+.pshot:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(7,9,11,.6))}
+.pbody{padding:20px 8px 4px;display:flex;flex-direction:column;flex:1;gap:10px}
+.plabel{font:500 11px 'JetBrains Mono';letter-spacing:1.6px;color:var(--gold);text-transform:uppercase}
+.pcard h3{font-family:'Playfair Display',serif;font-size:clamp(24px,2.4vw,31px);line-height:1.15}
+.pcard p{color:var(--mut);font-size:15px}
+.pcard .pills{margin-top:4px}
+.pcard .pills span{padding:5px 12px;font-size:12px;border-radius:999px;font-weight:600}
+.pfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.pfoot .btn{padding:9px 18px;font-size:13px}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(3,5,7,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px;opacity:0;transition:opacity .25s}
+.modal[hidden]{display:none}
+.modal.show{opacity:1}
+.mbox{width:min(760px,100%);max-height:90vh;overflow:auto;padding:34px;position:relative;transform:translateY(20px) scale(.98);transition:transform .25s;background:#0b0f12}
+.modal.show .mbox{transform:none}
+.mclose{position:absolute;right:18px;top:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:16px;cursor:pointer}
+.mclose:hover{border-color:var(--em);color:var(--em)}
+.mlabel{font:500 11px 'JetBrains Mono';letter-spacing:1.8px;color:var(--gold);text-transform:uppercase;padding-right:50px}
+.mbox h3{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,40px);margin:8px 0 4px;padding-right:50px}
+.mrole{color:var(--em);font-weight:600;margin-bottom:20px}
+.mshot{height:240px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(135deg,#0d1f33,#1a1233);background-size:cover;background-position:center top;margin-bottom:26px}
+.mbox h4{font:600 12px 'Inter';letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin:22px 0 10px}
+.mbox>p,.sysbox p{color:#c3cdc9;font-size:15.5px}
+.checks{list-style:none;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;color:#c3cdc9;font-size:15px}
+.checks li:before{content:"✓";flex:none;display:grid;place-items:center;width:20px;height:20px;margin-top:2px;border-radius:50%;border:1px solid var(--em);color:var(--em);font-size:11px}
+.sysbox{margin:24px 0;padding:18px 20px;border-radius:14px;border:1px solid rgba(var(--virgb),.4);background:rgba(var(--virgb),.07)}
+.sysbox b{display:block;color:var(--vi);font-size:12px;letter-spacing:1.8px;margin-bottom:6px}
+.mact{margin-top:24px}
+@media (max-width:860px){.pgrid{grid-template-columns:1fr}}
+@media (max-width:620px){.mbox{padding:24px 20px}.pshot{height:170px}}
 </style>
 </head>
 <body>
@@ -392,47 +428,24 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
   <div class="wrap">
     <div class="eyebrow">Selected work</div>
     <h2 class="title reveal">Featured projects.</h2>
-    <div class="projects">
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_3.png')"></div>
-        <div class="body"><h3>Falling Ball Viscosity Timer</h3>
-          <p>Arduino Mega timing system with two proximity sensors that measures how long a steel ball takes to fall through a liquid sample, with an offline web dashboard for live timing, per-sample logs and CSV export.</p>
-          <span class="tech">Arduino Mega · Proximity Sensors · HTML · JavaScript</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/Smart-Document-Insights" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_1.png')"></div>
-        <div class="body"><h3>Smart Document Insights – Local RAG Application</h3>
-          <p>Local document Q&amp;A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.</p>
-          <span class="tech">Python · FastAPI · RAG · ChromaDB · Ollama</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_2.png')"></div>
-        <div class="body"><h3>AI Interview &amp; Candidate Assessment System</h3>
-          <p>FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.</p>
-          <span class="tech">Python · FastAPI · LLM · Ollama</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_4.png')"></div>
-        <div class="body"><h3>Online Fraud Detection using Machine Learning</h3>
-          <p>Applied machine learning techniques to identify patterns associated with fraudulent transactions.</p>
-          <span class="tech">Python · Pandas · Scikit-learn · Machine Learning</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_5.png')"></div>
-        <div class="body"><h3>Music Store Data Analysis using SQL</h3>
-          <p>Analysed music store data using SQL queries to explore business performance and answer analytical questions.</p>
-          <span class="tech">SQL · Joins · CTEs · Window Functions</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-      <a class="glass proj reveal" href="https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL" target="_blank" rel="noopener">
-        <div class="shot" style="background-image:url('images/proj_6.png')"></div>
-        <div class="body"><h3>Talent Start – Web-Based Job Portal</h3>
-          <p>Job portal connecting fresh graduates with employers through job postings, applications and application status tracking.</p>
-          <span class="tech">PHP · Laravel · MySQL · Web Development</span><span class="go">View project →</span></div><span class="glare"></span></a>
-
-    </div>
+    <div class="pgrid" id="pgrid"></div>
   </div>
 </section>
+
+<div class="modal" id="pmodal" hidden aria-hidden="true">
+  <div class="mbox glass" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <button class="mclose" id="mclose" type="button" aria-label="Close">✕</button>
+    <div class="mlabel" id="mlabel"></div>
+    <h3 id="mtitle"></h3>
+    <div class="mrole" id="mrole"></div>
+    <div class="mshot" id="mshot"></div>
+    <h4>Overview</h4><p id="mover"></p>
+    <h4>Key contributions</h4><ul class="checks" id="mcont"></ul>
+    <div class="sysbox"><b>◈ SYSTEM DESIGN</b><p id="msys"></p></div>
+    <div class="pills" id="mtech"></div>
+    <div class="mact"><a class="btn primary" id="mlink" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+  </div>
+</div>
 
 <!-- EDUCATION -->
 <section id="education">
@@ -520,6 +533,70 @@ a.crow:hover{transform:translateY(-3px);border-color:rgba(var(--emrgb),.55)}
   // reveal
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   $$('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+
+
+  // projects
+  var P=[
+   {cat:'IoT & Instrumentation',t:'Falling Ball Viscosity Timer',role:'Hardware & Dashboard Developer',img:'images/proj_3.png',
+    d:'Arduino Mega timing system with two proximity sensors that measures how long a steel ball takes to fall through a liquid sample, with an offline web dashboard for live timing, per-sample logs and CSV export.',
+    o:'A falling-ball timer for viscosity testing. Two inductive proximity sensors record when the ball enters and leaves each sensor, and the dashboard logs every drop against a sample ID.',
+    c:['Wired two proximity sensors to an Arduino Mega and wrote interrupt-based timing for four points (t1 to t4) per drop.','Built an offline dashboard with a test-tube animation, live timing, per-sample history and CSV export.','Packaged the dashboard as a single offline file that opens like an app, so it can be shared easily.'],
+    sys:'Proximity sensors → Arduino Mega (interrupt timing) → serial at 9600 baud → browser dashboard (Web Serial API, local storage).',
+    tech:['Arduino Mega','Proximity Sensors','HTML','JavaScript'],url:'https://github.com/lateshkarmalkar/Arduino-Based-Measurement-Prototype'},
+   {cat:'AI · Local RAG Application',t:'Smart Document Insights',role:'Developer',img:'images/proj_1.png',
+    d:'Local document Q&A application for PDF, DOCX and Excel files using FastAPI, ChromaDB, Sentence Transformers and Llama 3.1 via Ollama.',
+    o:'A private, locally hosted assistant that answers questions from your own documents without sending data to an outside service.',
+    c:['Built a FastAPI backend that accepts PDF, DOCX and Excel files.','Used Sentence Transformers and ChromaDB to search the documents for relevant passages.','Generated answers with Llama 3.1 running locally through Ollama.'],
+    sys:'Documents → text extraction → embeddings in ChromaDB → retrieval → Llama 3.1 (Ollama) → answer.',
+    tech:['Python','FastAPI','RAG','ChromaDB','Ollama'],url:'https://github.com/lateshkarmalkar/Smart-Document-Insights'},
+   {cat:'AI · Hiring Tech',t:'AI Interview & Candidate Assessment',role:'Developer',img:'images/proj_2.png',
+    d:'FastAPI-based interview application with resume and job description analysis, interview recording, transcription and answer evaluation.',
+    o:'An interview platform that matches a resume to a job description, asks questions, records the interview and scores the answers.',
+    c:['Analysed resumes against job descriptions and generated interview questions.','Added camera and microphone recording with automatic transcription.','Built answer evaluation and scoring using a locally hosted language model.'],
+    sys:'Resume + job description → LLM (Ollama) → questions → recorded answers → transcription → scoring, served by FastAPI.',
+    tech:['Python','FastAPI','LLM','Ollama'],url:'https://github.com/lateshkarmalkar/AI-Interview-Candidate-Assessment-System'},
+   {cat:'Machine Learning',t:'Online Fraud Detection',role:'Data Analyst',img:'images/proj_4.png',
+    d:'Applied machine learning techniques to identify patterns associated with fraudulent transactions.',
+    o:'A machine-learning notebook that looks for patterns in transaction data that separate fraudulent payments from genuine ones.',
+    c:['Prepared and explored transaction data with Pandas.','Applied machine-learning models in Scikit-learn to identify fraud patterns.','Documented the full workflow in a Jupyter notebook.'],
+    sys:'Transaction data → cleaning and exploration → model training (Scikit-learn) → evaluation.',
+    tech:['Python','Pandas','Scikit-learn','Machine Learning'],url:'https://github.com/lateshkarmalkar/Online-fraud-detection-using-machine-learning/blob/main/online_fraud_detection_using_machine_learning.ipynb'},
+   {cat:'SQL · Data Analysis',t:'Music Store Data Analysis',role:'Data Analyst',img:'images/proj_5.png',
+    d:'Analysed music store data using SQL queries to explore business performance and answer analytical questions.',
+    o:'A set of SQL queries on a music store database that answer business questions about sales and performance.',
+    c:['Wrote queries using joins, CTEs and window functions.','Answered analytical questions about the store\'s business performance.','Shared the full query file on GitHub.'],
+    sys:'Relational music-store database → SQL (joins, CTEs, window functions) → business insights.',
+    tech:['SQL','Joins','CTEs','Window Functions'],url:'https://github.com/lateshkarmalkar/SQL-Query-on-Music-store-database/blob/main/sql%20queries%20on%20Music%20Store%20Database.txt'},
+   {cat:'Web Platform',t:'Talent Start – Job Portal',role:'Developer',img:'images/proj_6.png',
+    d:'Job portal connecting fresh graduates with employers through job postings, applications and application status tracking.',
+    o:'A web portal where employers post jobs and fresh graduates apply and follow the status of their applications.',
+    c:['Built job posting and application features for employers and candidates.','Added application status tracking.','Developed the back end in PHP and Laravel with a MySQL database.'],
+    sys:'Laravel (PHP) application → MySQL database → employer and candidate views.',
+    tech:['PHP','Laravel','MySQL','Web Development'],url:'https://github.com/lateshkarmalkar/WEB-BASED-JOB-PORTAL'}
+  ];
+  var grid=$('#pgrid'),M=$('#pmodal'),lastFocus=null;
+  function esc(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  P.forEach(function(p,i){
+    var n=('0'+(i+1)).slice(-2),el=document.createElement('article');
+    el.className='glass pcard reveal';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label','Open project: '+p.t);
+    el.innerHTML='<div class="pshot" style="background-image:url(\''+p.img+'\')"></div><div class="pbody"><div class="plabel">'+n+' · '+esc(p.cat)+'</div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><div class="pills">'+p.tech.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div><div class="pfoot"><span>'+esc(p.role)+'</span><span class="btn primary">View Project ↗</span></div></div>';
+    el.addEventListener('click',function(){openP(i,el)});
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openP(i,el)}});
+    grid.appendChild(el);io.observe(el);
+  });
+  function openP(i,from){var p=P[i];lastFocus=from;
+    $('#mlabel').textContent=('0'+(i+1)).slice(-2)+' · PROJECT · '+p.cat;$('#mtitle').textContent=p.t;$('#mrole').textContent=p.role;
+    $('#mshot').style.backgroundImage="url('"+p.img+"')";$('#mover').textContent=p.o;
+    $('#mcont').innerHTML=p.c.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
+    $('#msys').textContent=p.sys;$('#mtech').innerHTML=p.tech.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
+    $('#mlink').href=p.url;
+    M.hidden=false;M.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+    requestAnimationFrame(function(){M.classList.add('show');$('#mclose').focus()});}
+  function closeP(){M.classList.remove('show');M.setAttribute('aria-hidden','true');document.body.style.overflow='';
+    setTimeout(function(){M.hidden=true},250);if(lastFocus)lastFocus.focus()}
+  $('#mclose').addEventListener('click',closeP);
+  M.addEventListener('click',function(e){if(e.target===M)closeP()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!M.hidden)closeP()});
 
   // typing
   var roles=['Junior Data Analyst','AI & Machine Learning Developer','Python Developer','Data Automation Enthusiast'],ri=0,ci=0,del=false,t=$('#typed');
